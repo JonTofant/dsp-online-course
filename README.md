@@ -10,7 +10,7 @@ interactive demos relied on Java applets and Adobe Flash (both unsupported in
 current browsers) and whose layout used framesets. Everything now runs in any
 modern browser with no plug-ins.
 
-**Live demo:** _(GitHub Pages URL appears here once deployed)_
+**Live demo:** https://jontofant.github.io/dsp-online-course/
 
 ## Contents
 
