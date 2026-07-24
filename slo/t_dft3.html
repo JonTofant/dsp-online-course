@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diskretna Fourierjeva transformacija · DSP Online Course</title>
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav">
+    <a class="brand" href="index.html">
+      <span class="mark">∿</span>
+      <span class="brand-txt">DSP<small>Digitalno procesiranje signalov</small></span>
+    </a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span></button>
+    <div class="nav-links">
+      <a href="index.html">Domov</a>
+<a href="tutorial.html" class="active">Tečaji</a>
+<a href="demo.html">Demo</a>
+<a href="exercises.html">Vaje</a>
+<a href="links.html">Povezave</a>
+<a href="contact.html">Kontakt</a>
+
+    </div>
+    <div class="nav-tools">
+      <div class="lang-switch"><a href="../eng/index.html" title="English">EN</a>
+<a href="../slo/index.html" class="active" title="Slovenščina">SL</a>
+<a href="../mac/index.html" title="Македонски">MK</a>
+</div>
+      <button class="icon-btn" data-theme-toggle aria-label="Toggle theme">🌙</button>
+    </div>
+  </nav>
+</header>
+
+<main class="container">
+  <div class="crumbs"><a href="index.html">Domov</a><span>/</span><a href="tutorial.html">Tečaji</a><span>/</span>Diskretna Fourierjeva transformacija</div>
+  <div class="tut-layout">
+    <aside class="tut-side"><h4>Poglavja</h4><a href="t_signali1.html">Signali</a><a href="t_z1.html">Z-transformacija</a><a href="t_sistemi1.html">Diskretni sistemi</a><a href="t_diskretizacija1.html">Vzorčenje</a><a href="t_dft1.html" class="active">Diskretna Fourierjeva transformacija</a><a href="t_digitalnifiltri1.html">Digitalni filtri</a></aside>
+    <div>
+      <div class="page-head">
+        <span class="eyebrow">Diskretna Fourierjeva transformacija · 3/3</span>
+        <h1 class="page-title">Diskretna Fourierjeva transformacija</h1>
+      </div>
+      <article class="tut-article">
+        <p><b>DISKRETNA FOURIERJEVA TRANSFORMACIJA:</b> FFT algoritem </p>
+
+ 
+ <hr>
+ 
+ <p>...se uporablja za hitro in u&#269;inkovito ra&#269;unanje DFT. </p>
+
+ 
+ <p>Hitrost</p>
+
+ 
+ <p>pridobimo z drasti&#269;nim zmanj&scaron;anjem
+&scaron;tevila potrebnih operacij (se&scaron;tevanja in množenja) v
+primerjavi z ra&#269;unanjem DFT po njeni definiciji </p>
+
+ 
+ <p><strong>Operacija Po definiciji</strong><strong> &nbsp; </strong><strong> </strong><strong> </strong><strong>Z FFT algoritmom</strong><strong> </strong> <br>
+se&scaron;tevanje
+ <img class="eq" src="../media/Tut_dft3_e_clip_image002.gif" alt="1" loading="lazy"> <img class="eq" src="../media/Tut_dft3_e_clip_image004.gif" alt="2" loading="lazy"></p>
+
+ 
+ <p>množenje <img class="eq" src="../media/Tut_dft3_e_clip_image006.gif" alt="3" loading="lazy"> <img class="eq" src="../media/Tut_dft3_e_clip_image008.gif" alt="4" loading="lazy"></p>
+
+ 
+ <p><strong>&nbsp;U&#269;inkovitost</strong><strong></strong><br>
+
+ <br>
+dosežemo tako, da isti algoritem uporabljamo za izra&#269;un tako
+transformacije kot inverzne transformacije. Vhodni signal mora biti
+bitno reverziran. V primeru izra&#269;una IDFT morata biti vhodni in izhodni
+signal konjugirana in deljena z&nbsp;<img class="eq" src="../media/Tut_dft3_e_clip_image010.gif" alt="5" loading="lazy">. </p>
+
+ 
+ <p><strong>Zamisel</strong><strong></strong></p>
+
+ 
+ <p>Osnovna zamisel FFT algoritma je, da izra&#269;unamo ve&#269; DFT kratkih signalov namesto ene DFT signala dolžine N </p>
+
+ 
+ <p>Osnovni algoritem deluje za signale, katerih dolžina N zadosti pogoju&nbsp;<img class="eq" src="../media/Tut_dft3_e_clip_image012.gif" alt="7" loading="lazy">.<br>
+Signal razdelimo na dva signala polovi&#269;ne dolžine.<br>
+Prvi signal je: </p>
+
+ 
+ <p>&nbsp;<img class="eq" src="../media/Tut_dft3_e_clip_image014.gif" alt="8" loading="lazy"></p>
+
+ 
+ <p>in vsebuje sodo indeksirane vzorce od&nbsp;<img class="eq" src="../media/Tut_dft3_e_clip_image016.gif" alt="9" loading="lazy">, drugi signal pa je </p>
+
+ 
+ <p><img class="eq" src="../media/Tut_dft3_e_clip_image018.gif" alt="11" loading="lazy">&nbsp;</p>
+
+ 
+ <p>ki vsebuje liho indeksirane vzorce od&nbsp;<img class="eq" src="../media/Tut_dft3_e_clip_image016_0000.gif" alt="10" loading="lazy">.<br>
+Naslednje ena&#269;be se uporabljajo za rekonstrukcijo vseh N vzorcev iz&nbsp;<img class="eq" src="../media/Tut_dft3_e_clip_image021.gif" alt="12" loading="lazy"> s pomo&#269;jo <img class="eq" src="../media/Tut_dft3_e_clip_image023.gif" alt="13" loading="lazy"> in <img class="eq" src="../media/Tut_dft3_e_clip_image025.gif" alt="14" loading="lazy">:</p>
+
+ 
+ <p><img class="eq" src="../media/Tut_dft3_m_image030.gif" alt="dft_3_19" loading="lazy"></p>
+
+ 
+ <p>Ti dve ena&#269;bi sta znani kot metulj&#269;ek (butterfly) in tvorita osnovni gradnik FFT algoritma.</p>
+      </article>
+      <div class="pager"><a href="t_dft2.html">← Nazaj</a><a href="t_digitalnifiltri1.html">Naprej →</a></div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-cols">
+      <div><strong>DSP Online Course</strong><br>Kombiniran učni sistem</div>
+      <div style="max-width:46ch">Projekt TEMPUS Fakultete za elektrotehniko in informacijske tehnologije v Skopju s Fakulteto za elektrotehniko, računalništvo in informatiko v Mariboru.</div>
+    </div>
+    <img src="../assets/img/tempus.gif" alt="TEMPUS">
+  </div>
+</footer>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>

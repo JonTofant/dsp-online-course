@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Signals · DSP Online Course</title>
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav">
+    <a class="brand" href="index.html">
+      <span class="mark">∿</span>
+      <span class="brand-txt">DSP<small>Digital Signal Processing</small></span>
+    </a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span></button>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+<a href="tutorial.html" class="active">Tutorial</a>
+<a href="demo.html">Demos</a>
+<a href="exercises.html">Exercises</a>
+<a href="links.html">Links</a>
+<a href="contact.html">Contact</a>
+
+    </div>
+    <div class="nav-tools">
+      <div class="lang-switch"><a href="../eng/index.html" class="active" title="English">EN</a>
+<a href="../slo/index.html" title="Slovenščina">SL</a>
+<a href="../mac/index.html" title="Македонски">MK</a>
+</div>
+      <button class="icon-btn" data-theme-toggle aria-label="Toggle theme">🌙</button>
+    </div>
+  </nav>
+</header>
+
+<main class="container">
+  <div class="crumbs"><a href="index.html">Home</a><span>/</span><a href="tutorial.html">Tutorial</a><span>/</span>Signals</div>
+  <div class="tut-layout">
+    <aside class="tut-side"><h4>Chapters</h4><a href="t_signali1.html" class="active">Signals</a><a href="t_z1.html">Z-Transform</a><a href="t_sistemi1.html">Discrete Systems</a><a href="t_diskretizacija1.html">Sampling</a><a href="t_dft1.html">Discrete Fourier Transform</a><a href="t_digitalnifiltri1.html">Digital Filters</a></aside>
+    <div>
+      <div class="page-head">
+        <span class="eyebrow">Signals · 4/4</span>
+        <h1 class="page-title">Signals</h1>
+      </div>
+      <article class="tut-article">
+        <p><b>
+ SIGNALS: some special signals</b></p>
+ <hr>
+ <p>Some signals are of great 
+ importance since they are building blocks of vast array of signals. 
+ Such signals are: real exponential signals, complex exponential 
+ signals, Dirac impulse and Heaviside signal.</p>
+ <p>1. Exponential signal (CT)</p>
+ <p>First, we'll consider signals of the following 
+ kind:</p>
+ <p>
+ <img class="eq" src="../media/Tut_signali4_m_clip_image002.gif" alt="1" loading="lazy"> where <img class="eq" src="../media/Tut_signali4_m_clip_image004.gif" alt="2" loading="lazy"> and <img class="eq" src="../media/Tut_signali4_m_clip_image006.gif" alt="3" loading="lazy">&nbsp;&nbsp;</p>
+ <p>Depending on the constant<i>s</i> 
+ , there are three different cases:</p>
+ <p><em>real exponential signal</em></p>
+ <p>&nbsp;... is the signal 
+ <img class="eq" src="../media/Tut_signali4_m_clip_image010.gif" alt="5" loading="lazy">&nbsp;&nbsp;(<img class="eq" src="../media/Tut_signali4_m_clip_image012.gif" alt="6" loading="lazy">) .&nbsp;If 
+ <img class="eq" src="../media/Tut_signali4_m_clip_image016.gif" alt="8" loading="lazy">then 
+ it converges, if 
+ <img class="eq" src="../media/Tut_signali4_m_clip_image018.gif" alt="9" loading="lazy">then 
+ it diverges.<br><br><em>imaginary exponential signal</em></p>
+ <p>... is the signal 
+ <img class="eq" src="../media/Tut_signali4_m_clip_image020.gif" alt="1" loading="lazy">(<img class="eq" src="../media/Tut_signali4_m_clip_image022.gif" alt="3" loading="lazy">).</p>
+ <p>It is periodic with fundamental period 
+ <img class="eq" src="../media/Tut_signali4_m_clip_image024.gif" alt="4" loading="lazy"><br>
+ and fundamental frequency 
+ <img class="eq" src="../media/Tut_signali4_m_clip_image026.gif" alt="5" loading="lazy">:</p>
+ 
+ <img class="eq" src="../media/Tut_signali4_m_clip_image030.gif" alt="7" loading="lazy">=
+ <img class="eq" src="../media/Tut_signali4_m_clip_image028.gif" alt="6" loading="lazy">
+ <p>This signal is linear combination 
+ of two periodic signals with same fundamental period. We call </p>
+ 
+ <img class="eq" src="../media/image002.gif" alt="" loading="lazy">&nbsp; 
+ sinusoidal signal. This signal can be represented as linear 
+ combination of two imaginary exponential signals:<br>
+ 
+ <img class="eq" src="../media/Tut_signali4_m_clip_image037.gif" alt="1" loading="lazy"><p>
+ The energy of this signal is infinite while its average power is:</p>
+ <p>
+ <img class="eq" src="../media/Tut_signali4_m_clip_image045.gif" alt="5" loading="lazy"></p>
+ 
+ <p><em>complex exponential signal</em></p>
+ <p>&hellip; is the signal
+ <img class="eq" src="../media/Tut_signali4_m_clip_image047.gif" alt="6" loading="lazy">. 
+ If &#963;&lt;0 it 
+ is decaying sinusoidal signal, if 
+ &#963;&gt;0 it is 
+ growing sinusoidal signal.</p>
+ <p>
+ <img class="eq" src="../media/Tut_signali4_m_clip_image002.jpg" alt="6" loading="lazy"></p>
+ 
+ </p>
+ <p>2. Exponential signal (DT)</p>
+ <p>Discrete version of this signal is<br>
+ <img class="eq" src="../media/Tut_signali4_m_clip_image002_0003.gif" alt="1" loading="lazy"> 
+ where 
+ <img class="eq" src="../media/Tut_signali4_m_clip_image004_0002.gif" alt="2" loading="lazy"> 
+ and 
+ <img class="eq" src="../media/Tut_signali4_m_clip_image006_0002.gif" alt="3" loading="lazy"></p>
+ <p><em>Real exponential signal(DT)</em></p>
+ <p>If the constant 
+ <img class="eq" src="../media/Tut_signali4_m_clip_image008_0002.gif" alt="4" loading="lazy"> 
+ then
+ <img class="eq" src="../media/Tut_signali4_m_clip_image010_0002.gif" alt="5" loading="lazy"> 
+ so the signal is real exponential signal. If 
+ <img class="eq" src="../media/Tut_signali4_m_clip_image012_0002.gif" alt="6" loading="lazy"> 
+ the signal is growing, if 
+ <img class="eq" src="../media/Tut_signali4_m_clip_image014_0000.gif" alt="7" loading="lazy"> 
+ the signal is decaying. <br>
+ &nbsp;<br>
+ <em>Imaginary exponential signal (DT)</em></p>
+ <p>is exponential signal where 
+ <img class="eq" src="../media/Tut_signali4_m_clip_image016_0000.gif" alt="8" loading="lazy"><br>
+ <img class="eq" src="../media/Tut_signali4_m_clip_image018_0000.gif" alt="9" loading="lazy"><br>
+ His alternative form is<br>
+ <img class="eq" src="../media/Tut_signali4_m_clip_image020_0001.gif" alt="8" loading="lazy">&nbsp; <br>
+ The signal 
+ <img class="eq" src="../media/Tut_signali4_m_clip_image022_0000.gif" alt="76" loading="lazy"> 
+ is sinusoidal discrete signal<em>.</em></p>
+ <p>
+ <img class="eq" src="../media/Tut_signali4_m_clip_image002_0000.jpg" alt="8" loading="lazy"></p>
+ 
+ <p>There is a big difference between 
+ the discrete and the analog sinusoidal signal. The discrete 
+ sinusoidal signal is periodic if 
+ <img class="eq" src="../media/Tut_signali4_m_clip_image002_0004.gif" alt="1" loading="lazy"> 
+ holds where <i>N</i> is integer. </p>
+ <p><em>Complex exponential signal</em></p>
+ <p>...is the signal
+ <img class="eq" src="../media/Tut_signali4_m_clip_image002_0003.gif" alt="1" loading="lazy"> 
+ where 
+ <img class="eq" src="../media/Tut_signali4_m_clip_image002_0005.gif" alt="1" loading="lazy"></p>
+ <p>
+ <img class="eq" src="../media/Tut_signali4_m_clip_image004_0006.gif" alt="2" loading="lazy"> </p>
+ <p>The real part of this complex signal decaying or 
+ growing sinusoidal discrete signal</p>
+ <p>Exponential signals are important because:</p>
+ <ul>
+ <ul>
+ <li>Most of the signals of interest can be represented as 
+ superposition of exponential signals </li>
+ <li>The system's response of such signal can be easily determined</li>
+ <li>complex exponential signals are eigenfunctions of LTI systems.</li>
+ </ul>
+ </ul>
+ <p><strong>3. Unit impulse (DT)</strong></p>
+ <p>The unit impulse is defined as:</p>
+ <ul>
+ <p>
+ <img class="eq" src="../media/Tut_signali4_m_clip_image002_0001.jpg" alt="6" loading="lazy"></p>
+ </ul>
+ <p><strong>4.</strong> <strong>Unit 
+ step (DT)</strong>&nbsp;</p>
+ <p>The unit step is defined as: </p>
+ <ul>
+ <p><em><u>
+ <img class="eq" src="../media/Tut_signali4_m_clip_image002_0002.jpg" alt="5" loading="lazy"></u></em></p>
+ </ul>
+ <p>The previous two signals are related:<br>&nbsp;<br>
+ <img class="eq" src="../media/Tut_signali4_m_clip_image002_0006.gif" alt="1" loading="lazy"> 
+ </p>
+ <p>Important property of the unit impulse: </p>
+ <p><strong>
+ <img class="eq" src="../media/Tut_signali4_m_clip_image013_0000.gif" alt="8" loading="lazy"></strong></p>
+ <p><strong>5.&nbsp; Dirac impulse and Heaviside 
+ signal (CT)</strong></p>
+ <p>We consider the following signals:</p>
+ <p>Dirac impulse: Heaviside signal:</p>
+ <p><strong>
+ <img class="eq" src="../media/Tut_signali4_m_clip_image002_0003.jpg" alt="4" loading="lazy"></strong></p>
+ <p>These signals are related:</p>
+ <p>
+ <img class="eq" src="../media/Tut_signali4_m_clip_image002_0007.gif" alt="1" loading="lazy"> and <img class="eq" src="../media/Tut_signali4_m_clip_image004_0010.gif" alt="2" loading="lazy"> </p>
+ <p>Important property of the Dirac impulse: <br> <br>
+ <img class="eq" src="../media/image004.gif" alt="" loading="lazy"></p>
+ <p>If the previous relation is integrated on interval 
+ containing the zero:</p>
+ <p>
+ <img class="eq" src="../media/Tut_signali4_m_clip_image014_0001.gif" alt="7" loading="lazy">
+ 
+ <img class="eq" src="../media/image006.gif" alt="" loading="lazy"><img class="eq" src="../media/image008.gif" alt="" loading="lazy"></p>
+ <p>&nbsp;These two signals are special because:</p>
+ <ul>
+ <ul>
+ <li>Most of the signals of interest can be represented as 
+ superposition of exponential signals </li>
+ <li>They can be used to represent signals containing 
+ singularities</li>
+ <li>System's response of these signals can be used to find 
+ the response of any arbitrary signal</li>
+ </ul>
+      </article>
+      <div class="pager"><a href="t_signali3.html">← Previous</a><a href="t_z1.html">Next →</a></div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-cols">
+      <div><strong>DSP Online Course</strong><br>Blended learning system</div>
+      <div style="max-width:46ch">A TEMPUS project of the Faculty of Electrical Engineering and Information Technologies, Skopje, with the Faculty of Electrical Engineering and Computer Science, Maribor.</div>
+    </div>
+    <img src="../assets/img/tempus.gif" alt="TEMPUS">
+  </div>
+</footer>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>

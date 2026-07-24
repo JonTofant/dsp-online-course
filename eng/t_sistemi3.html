@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Discrete Systems · DSP Online Course</title>
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav">
+    <a class="brand" href="index.html">
+      <span class="mark">∿</span>
+      <span class="brand-txt">DSP<small>Digital Signal Processing</small></span>
+    </a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span></button>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+<a href="tutorial.html" class="active">Tutorial</a>
+<a href="demo.html">Demos</a>
+<a href="exercises.html">Exercises</a>
+<a href="links.html">Links</a>
+<a href="contact.html">Contact</a>
+
+    </div>
+    <div class="nav-tools">
+      <div class="lang-switch"><a href="../eng/index.html" class="active" title="English">EN</a>
+<a href="../slo/index.html" title="Slovenščina">SL</a>
+<a href="../mac/index.html" title="Македонски">MK</a>
+</div>
+      <button class="icon-btn" data-theme-toggle aria-label="Toggle theme">🌙</button>
+    </div>
+  </nav>
+</header>
+
+<main class="container">
+  <div class="crumbs"><a href="index.html">Home</a><span>/</span><a href="tutorial.html">Tutorial</a><span>/</span>Discrete Systems</div>
+  <div class="tut-layout">
+    <aside class="tut-side"><h4>Chapters</h4><a href="t_signali1.html">Signals</a><a href="t_z1.html">Z-Transform</a><a href="t_sistemi1.html" class="active">Discrete Systems</a><a href="t_diskretizacija1.html">Sampling</a><a href="t_dft1.html">Discrete Fourier Transform</a><a href="t_digitalnifiltri1.html">Digital Filters</a></aside>
+    <div>
+      <div class="page-head">
+        <span class="eyebrow">Discrete Systems · 3/6</span>
+        <h1 class="page-title">Discrete Systems</h1>
+      </div>
+      <article class="tut-article">
+        <p><b>DISCRETE SYSTEMS: <strong>difference equation</strong></b></p>
+<hr>
+<p>The transfer function is <strong>rational</strong>: </p>
+<p><img class="eq" src="../media/Tut_sistemi3_e_clip_image002.gif" alt="1" loading="lazy"> </p>
+<p>The inverse Z-transform of the last equation gives the relation between the input and the output signal in a form called <strong>recursive difference equation:</strong> </p>
+<p><img class="eq" src="../media/Tut_sistemi3_e_clip_image002_0001.gif" alt="99" loading="lazy"></p>
+<p>The transfer function is a rational function <img class="eq" src="../media/Tut_sistemi3_e_clip_image006.gif" alt="3" loading="lazy">&nbsp;&nbsp;infinite impulse response (IIR type of discrete system) <img class="eq" src="../media/Tut_sistemi3_e_clip_image006_0000.gif" alt="4" loading="lazy">recursive difference equation </p>
+
+<p>The transfer function is <strong>polynomial</strong>:</p>
+<p>&nbsp;&nbsp; <img class="eq" src="../media/Tut_sistemi3_e_clip_image009.gif" alt="7" loading="lazy"> <img class="eq" src="../media/Tut_sistemi3_e_clip_image011.gif" alt="8" loading="lazy">&nbsp;<img class="eq" src="../media/Tut_sistemi3_e_clip_image013.gif" alt="9" loading="lazy"></p>
+<p>The inverse Z-transform of the last relation gives the relation between the input and the output signal in the form of a <strong>non-recursive difference equation</strong>:</p>
+<p><img class="eq" src="../media/Tut_sistemi3_e_clip_image002_0000.gif" alt="98" loading="lazy"></p>
+<p>The transfer function is a polynomial <img class="eq" src="../media/Tut_sistemi3_e_clip_image006_0001.gif" alt="5" loading="lazy">&nbsp;finite impulse response (FIR type of discrete system) <img class="eq" src="../media/Tut_sistemi3_e_clip_image006_0002.gif" alt="6" loading="lazy">non-recursive difference equation</p>
+<p>If a transfer function that is polynomial is multiplied and divided by the same polynomial, it will become a rational function </p>
+
+<p><strong>Conclusion:</strong><strong> </strong></p>
+<p><strong>IIR</strong> discerete system is characterized by <strong>recursive difference equation </strong>and a <strong>rational transfer function</strong><strong>.</strong> </p>
+<p><strong>FIR</strong> discrete system can be characterized by both <strong>non-recursive </strong>and <strong>recusive difference equations</strong> and also with a <strong>rational transfer function </strong>or <strong>polynomial transfer function</strong><strong>.</strong> </p>
+      </article>
+      <div class="pager"><a href="t_sistemi2.html">← Previous</a><a href="t_sistemi4.html">Next →</a></div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-cols">
+      <div><strong>DSP Online Course</strong><br>Blended learning system</div>
+      <div style="max-width:46ch">A TEMPUS project of the Faculty of Electrical Engineering and Information Technologies, Skopje, with the Faculty of Electrical Engineering and Computer Science, Maribor.</div>
+    </div>
+    <img src="../assets/img/tempus.gif" alt="TEMPUS">
+  </div>
+</footer>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Discrete Systems · DSP Online Course</title>
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav">
+    <a class="brand" href="index.html">
+      <span class="mark">∿</span>
+      <span class="brand-txt">DSP<small>Digital Signal Processing</small></span>
+    </a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span></button>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+<a href="tutorial.html" class="active">Tutorial</a>
+<a href="demo.html">Demos</a>
+<a href="exercises.html">Exercises</a>
+<a href="links.html">Links</a>
+<a href="contact.html">Contact</a>
+
+    </div>
+    <div class="nav-tools">
+      <div class="lang-switch"><a href="../eng/index.html" class="active" title="English">EN</a>
+<a href="../slo/index.html" title="Slovenščina">SL</a>
+<a href="../mac/index.html" title="Македонски">MK</a>
+</div>
+      <button class="icon-btn" data-theme-toggle aria-label="Toggle theme">🌙</button>
+    </div>
+  </nav>
+</header>
+
+<main class="container">
+  <div class="crumbs"><a href="index.html">Home</a><span>/</span><a href="tutorial.html">Tutorial</a><span>/</span>Discrete Systems</div>
+  <div class="tut-layout">
+    <aside class="tut-side"><h4>Chapters</h4><a href="t_signali1.html">Signals</a><a href="t_z1.html">Z-Transform</a><a href="t_sistemi1.html" class="active">Discrete Systems</a><a href="t_diskretizacija1.html">Sampling</a><a href="t_dft1.html">Discrete Fourier Transform</a><a href="t_digitalnifiltri1.html">Digital Filters</a></aside>
+    <div>
+      <div class="page-head">
+        <span class="eyebrow">Discrete Systems · 6/6</span>
+        <h1 class="page-title">Discrete Systems</h1>
+      </div>
+      <article class="tut-article">
+        <p><b>DISCRETE SYSTEMS: <strong>frequency characteristics</strong></b></p>
+<hr>
+<p>One discrete system </p>
+<ul>
+ <li>has transfer function <img class="eq" src="../media/Tut_sistemi6_e_clip_image002.gif" alt="1" loading="lazy">&nbsp;</li>
+ <li>is excited with a input signal &nbsp;&nbsp;<img class="eq" src="../media/Tut_sistemi6_e_clip_image004.gif" alt="5" loading="lazy"></li>
+ <li>we want to find the stationary response <img class="eq" src="../media/Tut_sistemi6_e_clip_image006.gif" alt="6" loading="lazy">&nbsp;</li>
+</ul>
+<p>The stationary response is:<strong> </strong></p>
+<p><img class="eq" src="../media/Tut_sistemi6_e_clip_image008.gif" alt="7" loading="lazy"> </p>
+<p><strong>Definition</strong>: When the variable z in the transfer function takes values from the unit circle we get the <strong>frequency characteristics of the system:</strong><strong> </strong></p>
+<p><img class="eq" src="../media/Tut_sistemi6_e_clip_image010.gif" alt="8" loading="lazy"> </p>
+<p><strong>Properties:</strong> </p>
+<ul>
+ <li><img class="eq" src="../media/Tut_sistemi6_e_clip_image012.gif" alt="9" loading="lazy">&nbsp;is <strong>periodic</strong><strong>&nbsp; </strong>function of <img class="eq" src="../media/Tut_sistemi6_e_clip_image014.gif" alt="10" loading="lazy">,&nbsp;with a period <img class="eq" src="../media/Tut_sistemi6_e_clip_image016.gif" alt="12" loading="lazy"> </li>
+ <li><img class="eq" src="../media/Tut_sistemi6_e_clip_image018.gif" alt="13" loading="lazy">&nbsp;is a complex function, consisting of two real functions </li>
+</ul>
+<p>We usually write the frequency characteristics as a function of the normalized frequency (digital frequency) <img class="eq" src="../media/Tut_sistemi6_e_clip_image020.gif" alt="14" loading="lazy"></p>
+<p>The module <img class="eq" src="../media/Tut_sistemi6_e_clip_image022.gif" alt="15" loading="lazy">&nbsp;is <strong>amplitude characteristics</strong> <br>
+ The argument &lt;<img class="eq" src="../media/Tut_sistemi6_e_clip_image024.gif" alt="16" loading="lazy">&nbsp;is <strong>phase characteristics</strong><strong> </strong></p>
+<ul>
+ <li>If the impulse response is a real signal, then <strong>the amplitude characteristics is even</strong>, while <strong>the phase characteristics is odd </strong>function of <img class="eq" src="../media/Tut_sistemi6_e_clip_image014_0000.gif" alt="11" loading="lazy"></li>
+</ul>
+<ul>
+ <li>The alternative way of representing these two real functions is: </li>
+</ul>
+<p><img class="eq" src="../media/Tut_sistemi6_e_clip_image027.gif" alt="17" loading="lazy">&nbsp;&nbsp; or&nbsp; <img class="eq" src="../media/Tut_sistemi6_e_clip_image029.gif" alt="18" loading="lazy"></p>
+<p><img class="eq" src="../media/Tut_sistemi6_e_clip_image031.gif" alt="19" loading="lazy">&nbsp;is called <strong>gain</strong></p>
+<p><img class="eq" src="../media/Tut_sistemi6_e_clip_image033.gif" alt="20" loading="lazy">, wher&#1077; <img class="eq" src="../media/Tut_sistemi6_e_clip_image035.gif" alt="21" loading="lazy">&nbsp;<strong>is phase delay</strong> </p>
+<p><strong>&nbsp;</strong></p>
+<p><strong>Analytical calculation</strong>:</p>
+<p> We put <img class="eq" src="../media/Tut_sistemi6_e_clip_image037.gif" alt="22" loading="lazy">&nbsp;in the transfer function <img class="eq" src="../media/Tut_sistemi6_e_clip_image002_0000.gif" alt="2" loading="lazy">&nbsp;to calculate the frequency characteristics </p>
+<p><strong>Graphical calculation</strong>: </p>
+<p> We calculate discrete values from the frequency characteristics in the points <img class="eq" src="../media/Tut_sistemi6_e_clip_image040.gif" alt="23" loading="lazy">&nbsp;on the unit circle: </p>
+<p>Value of the <strong>amplitude characteristics </strong>for <img class="eq" src="../media/Tut_sistemi6_e_clip_image040_0000.gif" alt="24" loading="lazy">:</p>
+<p><strong><img class="eq" src="../media/Tut_sistemi6_e_clip_image043.gif" alt="27" loading="lazy"></strong><strong>&nbsp;&nbsp; </strong></p>
+<p> where <img class="eq" src="../media/Tut_sistemi6_e_clip_image045.gif" alt="28" loading="lazy">&nbsp;and <img class="eq" src="../media/Tut_sistemi6_e_clip_image047.gif" alt="29" loading="lazy">&nbsp;are modules of the segments that connects the zeros and the poles in the z-plane with the point <img class="eq" src="../media/Tut_sistemi6_e_clip_image040_0001.gif" alt="25" loading="lazy">&nbsp;on the unit circle </p>
+<p>Value of the <strong>phase characteristics</strong> for <img class="eq" src="../media/Tut_sistemi6_e_clip_image050.gif" alt="30" loading="lazy">:</p>
+<p><strong>&lt;</strong><strong><img class="eq" src="../media/Tut_sistemi6_e_clip_image052.gif" alt="31" loading="lazy"></strong><strong>&nbsp; </strong></p>
+<p> where <img class="eq" src="../media/Tut_sistemi6_e_clip_image054.gif" alt="32" loading="lazy">&nbsp;and <img class="eq" src="../media/Tut_sistemi6_e_clip_image056.gif" alt="33" loading="lazy">&nbsp;are arguments of the segments that connect the zeros and the poles in the z-plane with the point <img class="eq" src="../media/Tut_sistemi6_e_clip_image040_0002.gif" alt="26" loading="lazy">&nbsp;on the unit circle </p>
+<p><strong>The graphical calculation clearly shows the dependence of frequency characteristics on the position of the zeros and the poles in the z-plane:</strong><strong> </strong></p>
+<ul>
+ <li>Each pole or zero of <img class="eq" src="../media/Tut_sistemi6_e_clip_image002_0001.gif" alt="3" loading="lazy">&nbsp;has the biggest influence on <img class="eq" src="../media/Tut_sistemi6_e_clip_image060.gif" alt="34" loading="lazy">&nbsp;in the frequency region that corresponds to the closest part of the unit circle to that specific pole or zero; </li>
+ <li>This influence of the pole/zero is increased when the pole/zero is closer to the unit circle; </li>
+ <li>Pole (zero) with a module nearly 1 causes local maximum (minimum) for the frequency on the unit circle that is closest to that pole (zero); </li>
+ <li>Every pole (zero) of <img class="eq" src="../media/Tut_sistemi6_e_clip_image002_0002.gif" alt="4" loading="lazy">&nbsp;on the unit circle causes an infinity value (zero value) for the amplitude characteristics and also a jump of <img class="eq" src="../media/Tut_sistemi6_e_clip_image063.gif" alt="35" loading="lazy">&nbsp;rad (<img class="eq" src="../media/Tut_sistemi6_e_clip_image065.gif" alt="36" loading="lazy">&nbsp;rad) for the phase characteristics. </li>
+</ul>
+      </article>
+      <div class="pager"><a href="t_sistemi5.html">← Previous</a><a href="t_diskretizacija1.html">Next →</a></div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-cols">
+      <div><strong>DSP Online Course</strong><br>Blended learning system</div>
+      <div style="max-width:46ch">A TEMPUS project of the Faculty of Electrical Engineering and Information Technologies, Skopje, with the Faculty of Electrical Engineering and Computer Science, Maribor.</div>
+    </div>
+    <img src="../assets/img/tempus.gif" alt="TEMPUS">
+  </div>
+</footer>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>

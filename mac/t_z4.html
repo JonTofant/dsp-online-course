@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="mk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Z Трансформација · DSP Online Course</title>
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav">
+    <a class="brand" href="index.html">
+      <span class="mark">∿</span>
+      <span class="brand-txt">DSP<small>Дигитално процесирање сигнали</small></span>
+    </a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span></button>
+    <div class="nav-links">
+      <a href="index.html">Дома</a>
+<a href="tutorial.html" class="active">Курс</a>
+<a href="demo.html">Демо</a>
+<a href="exercises.html">Задачи</a>
+<a href="links.html">Врски</a>
+<a href="contact.html">Контакт</a>
+
+    </div>
+    <div class="nav-tools">
+      <div class="lang-switch"><a href="../eng/index.html" title="English">EN</a>
+<a href="../slo/index.html" title="Slovenščina">SL</a>
+<a href="../mac/index.html" class="active" title="Македонски">MK</a>
+</div>
+      <button class="icon-btn" data-theme-toggle aria-label="Toggle theme">🌙</button>
+    </div>
+  </nav>
+</header>
+
+<main class="container">
+  <div class="crumbs"><a href="index.html">Дома</a><span>/</span><a href="tutorial.html">Курс</a><span>/</span>Z Трансформација</div>
+  <div class="tut-layout">
+    <aside class="tut-side"><h4>Поглавја</h4><a href="t_signali1.html">Сигнали</a><a href="t_z1.html" class="active">Z Трансформација</a><a href="t_sistemi1.html">Дискретни системи</a><a href="t_diskretizacija1.html">Дискретизација</a><a href="t_dft1.html">Дискретна Фуриеова Трансформација</a><a href="t_digitalnifiltri1.html">Дигитални филтри</a></aside>
+    <div>
+      <div class="page-head">
+        <span class="eyebrow">Z Трансформација · 4/8</span>
+        <h1 class="page-title">Z Трансформација</h1>
+      </div>
+      <article class="tut-article">
+        <p><b>
+Z- &#1058;&#1056;&#1040;&#1053;&#1057;&#1060;&#1054;&#1056;&#1052;&#1040;&#1062;&#1048;&#1032;&#1040;: &#1092;&#1086;&#1088;&#1084;&#1091;&#1083;&#1072; &#1079;&#1072; &#1080;&#1085;&#1074;&#1077;&#1088;&#1079;&#1080;&#1112;&#1072; 
+ </b></p>
+<hr>
+<p>&#1054;&#1076; &#1087;&#1086;&#1079;&#1085;&#1072;&#1090;&#1072; ZT <img class="eq" src="../media/Tut_z4_m_image002.gif" alt="z4_1" loading="lazy">,&nbsp;&#1080;&nbsp; &#1086;&#1073;&#1083;&#1072;&#1089;&#1090; &#1085;&#1072; &#1082;&#1086;&#1085;&#1074;&#1077;&#1088;&#1075;&#1077;&#1085;&#1094;&#1080;&#1112;&#1072; <img class="eq" src="../media/Tut_z4_m_image004.gif" alt="z4_2" loading="lazy"></p>
+<p>&#1084;&#1086;&#1078;&#1077; &#1076;&#1072; &#1089;&#1077; &#1088;&#1077;&#1087;&#1088;&#1086;&#1076;&#1091;&#1094;&#1080;&#1088;&#1072; &#1089;&#1080;&#1075;&#1085;&#1072;&#1083;&#1086;&#1090; <img class="eq" src="../media/Tut_z4_m_image006.gif" alt="z4_3" loading="lazy">&nbsp;&#1089;&#1086; &#1087;&#1086;&#1084;&#1086;&#1096; &#1085;&#1072; <b>&#1092;&#1086;&#1088;&#1084;&#1091;&#1083;&#1072;&#1090;&#1072; &#1079;&#1072; &#1080;&#1085;&#1074;&#1077;&#1088;&#1079;&#1080;&#1112;&#1072;</b>&nbsp; </p>
+<p><img class="eq" src="../media/Tut_z4_m_image008.gif" alt="z4_4" loading="lazy">, </p>
+<p>&#1082;&#1072;&#1076;&#1077; <img class="eq" src="../media/Tut_z4_m_image010.gif" alt="z4_5" loading="lazy"> &#1077; &#1079;&#1072;&#1090;&#1074;&#1086;&#1088;&#1077;&#1085;&#1072; &#1082;&#1088;&#1080;&#1074;&#1072; &#1082;&#1086;&#1112;&#1072; &#1083;&#1077;&#1078;&#1080; &#1074;&#1086; &#1086;&#1073;&#1083;&#1072;&#1089;&#1090;&#1072; &#1085;&#1072; &#1082;&#1086;&#1085;&#1074;&#1077;&#1088;&#1075;&#1077;&#1085;&#1094;&#1080;&#1112;&#1072; &#1085;&#1072; <img class="eq" src="../media/Tut_z4_m_image012.gif" alt="z4_6" loading="lazy"> &#1080; &#1075;&#1086; &#1086;&#1087;&#1092;&#1072;&#1116;&#1072; &#1082;&#1086;&#1086;&#1088;&#1076;&#1080;&#1085;&#1072;&#1090;&#1085;&#1080;&#1086;&#1090; &#1087;&#1086;&#1095;&#1077;&#1090;&#1086;&#1082;.</p>
+<p>&#1055;&#1086;&#1089;&#1077;&#1073;&#1077;&#1085; &#1089;&#1083;&#1091;&#1095;&#1072;&#1112;: &#1077;&#1076;&#1080;&#1085;&#1080;&#1095;&#1085;&#1072;&#1090;&#1072; &#1082;&#1088;&#1091;&#1078;&#1085;&#1080;&#1094;&#1072; &#1083;&#1077;&#1078;&#1080; &#1074;&#1086; &#1076;&#1086;&#1084;&#1077;&#1085;&#1086;&#1090; &#1085;&#1072; &#1082;&#1086;&#1085;&#1074;&#1077;&#1088;&#1075;&#1077;&#1085;&#1094;&#1080;&#1112;&#1072;</p>
+<p><img class="eq" src="../media/Tut_z4_m_image014.gif" alt="z4_6" loading="lazy"> </p>
+      </article>
+      <div class="pager"><a href="t_z3.html">← Претходно</a><a href="t_z5.html">Следно →</a></div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-cols">
+      <div><strong>DSP Online Course</strong><br>Комбиниран систем на учење</div>
+      <div style="max-width:46ch">TEMPUS проект на Факултетот за електротехника и информациски технологии во Скопје, со Факултетот за електротехника, сметачство и информатика во Марибор.</div>
+    </div>
+    <img src="../assets/img/tempus.gif" alt="TEMPUS">
+  </div>
+</footer>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>

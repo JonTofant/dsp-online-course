@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Z-transformacija · DSP Online Course</title>
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav">
+    <a class="brand" href="index.html">
+      <span class="mark">∿</span>
+      <span class="brand-txt">DSP<small>Digitalno procesiranje signalov</small></span>
+    </a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span></button>
+    <div class="nav-links">
+      <a href="index.html">Domov</a>
+<a href="tutorial.html" class="active">Tečaji</a>
+<a href="demo.html">Demo</a>
+<a href="exercises.html">Vaje</a>
+<a href="links.html">Povezave</a>
+<a href="contact.html">Kontakt</a>
+
+    </div>
+    <div class="nav-tools">
+      <div class="lang-switch"><a href="../eng/index.html" title="English">EN</a>
+<a href="../slo/index.html" class="active" title="Slovenščina">SL</a>
+<a href="../mac/index.html" title="Македонски">MK</a>
+</div>
+      <button class="icon-btn" data-theme-toggle aria-label="Toggle theme">🌙</button>
+    </div>
+  </nav>
+</header>
+
+<main class="container">
+  <div class="crumbs"><a href="index.html">Domov</a><span>/</span><a href="tutorial.html">Tečaji</a><span>/</span>Z-transformacija</div>
+  <div class="tut-layout">
+    <aside class="tut-side"><h4>Poglavja</h4><a href="t_signali1.html">Signali</a><a href="t_z1.html" class="active">Z-transformacija</a><a href="t_sistemi1.html">Diskretni sistemi</a><a href="t_diskretizacija1.html">Vzorčenje</a><a href="t_dft1.html">Diskretna Fourierjeva transformacija</a><a href="t_digitalnifiltri1.html">Digitalni filtri</a></aside>
+    <div>
+      <div class="page-head">
+        <span class="eyebrow">Z-transformacija · 6/8</span>
+        <h1 class="page-title">Z-transformacija</h1>
+      </div>
+      <article class="tut-article">
+        <p><i><b>
+Z- TRANSFORMACIJA: iskanje inverzne transformacije 
+ </b></i></p>
+<hr>
+<ul>
+ <li><strong>Z Cauchyjevim teoremom</strong></li>
+</ul>
+<p><strong>&nbsp;</strong></p>
+<p>Za iskanje inverzne Z-transformacije iz njene definicije uporabimo Cauchyjev teorem ostanka (residuima) </p>
+<p><img class="eq" src="../media/Tut_z6_e_clip_image002.gif" alt="1" loading="lazy"></p>
+<p>kjer je <img class="eq" src="../media/Tut_z6_e_clip_image004.gif" alt="2" loading="lazy">&nbsp;za <img class="eq" src="../media/Tut_z6_e_clip_image006.gif" alt="3" loading="lazy">&nbsp;&nbsp;or <img class="eq" src="../media/Tut_z6_e_clip_image008.gif" alt="4" loading="lazy">&nbsp;&nbsp;for <img class="eq" src="../media/Tut_z6_e_clip_image010.gif" alt="5" loading="lazy"></p>
+<ul>
+ <li><strong>Parcialni ulomki</strong><strong> </strong></li>
+</ul>
+<p><strong>&nbsp;</strong>Kadar ima funkcija &nbsp;<img class="eq" src="../media/Tut_z6_e_clip_image012.gif" alt="6" loading="lazy">&nbsp; slede&#269;o obliko <img class="eq" src="../media/Tut_z6_e_clip_image014.gif" alt="7" loading="lazy">, jo lahko izrazimo kot vsoto elementarnih funkcij, ki so naštete v tabeli Z-transformacije. </p>
+<ul>
+ <li>&#268;e iš&#269;emo kavzalen signal, naredimo razcep na parcialne ulomke za &nbsp;<img class="eq" src="../media/Tut_z6_e_clip_image016.gif" alt="8" loading="lazy">&nbsp;</li>
+ <li>&#268;e iš&#269;emo nekavzalen signal, naredimo razcep na parcialne ulomke za <img class="eq" src="../media/Tut_z6_e_clip_image018.gif" alt="9" loading="lazy"></li>
+ <li>&#268;e iš&#269;emo dvostranski signal, potem, glede na pole, najprej dolo&#269;imo <img class="eq" src="../media/Tut_z6_e_clip_image020.gif" alt="10" loading="lazy">&nbsp;(vsebuje pole <img class="eq" src="../media/Tut_z6_e_clip_image022.gif" alt="11" loading="lazy">) in <img class="eq" src="../media/Tut_z6_e_clip_image024.gif" alt="12" loading="lazy">&nbsp;(vsebuje pole <img class="eq" src="../media/Tut_z6_e_clip_image026.gif" alt="13" loading="lazy">) ter naredimo razcep na parcialne ulomke dobljenih funkcij </li>
+</ul>
+      </article>
+      <div class="pager"><a href="t_z5.html">← Nazaj</a><a href="t_z7.html">Naprej →</a></div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-cols">
+      <div><strong>DSP Online Course</strong><br>Kombiniran učni sistem</div>
+      <div style="max-width:46ch">Projekt TEMPUS Fakultete za elektrotehniko in informacijske tehnologije v Skopju s Fakulteto za elektrotehniko, računalništvo in informatiko v Mariboru.</div>
+    </div>
+    <img src="../assets/img/tempus.gif" alt="TEMPUS">
+  </div>
+</footer>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>

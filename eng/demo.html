@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demos · DSP Online Course</title>
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav">
+    <a class="brand" href="index.html">
+      <span class="mark">∿</span>
+      <span class="brand-txt">DSP<small>Digital Signal Processing</small></span>
+    </a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span></button>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+<a href="tutorial.html">Tutorial</a>
+<a href="demo.html" class="active">Demos</a>
+<a href="exercises.html">Exercises</a>
+<a href="links.html">Links</a>
+<a href="contact.html">Contact</a>
+
+    </div>
+    <div class="nav-tools">
+      <div class="lang-switch"><a href="../eng/index.html" class="active" title="English">EN</a>
+<a href="../slo/index.html" title="Slovenščina">SL</a>
+<a href="../mac/index.html" title="Македонски">MK</a>
+</div>
+      <button class="icon-btn" data-theme-toggle aria-label="Toggle theme">🌙</button>
+    </div>
+  </nav>
+</header>
+
+<main class="container">
+  <div class="crumbs"><a href="index.html">Home</a><span>/</span>Demos</div>
+  <div class="page-head">
+    <span class="eyebrow">Demos</span>
+    <h1 class="page-title">Try the interactive demos</h1>
+    <hr class="rule">
+  </div>
+  <div class="notice"><span class="i">ℹ️</span><span>These interactive tools replace the original Java/Flash demos and run in any modern browser — no plug-ins.</span></div>
+  <div class="demo-tabs" data-tabs><button data-tab="convolution">Convolution</button><button data-tab="correlation">Correlation</button><button data-tab="polezero">Pole-Zero</button><button data-tab="sampling">Sampling</button><button data-tab="dft">DFT Properties</button><button data-tab="filter">Filter Design</button></div>
+  <div class="demo-panel" data-tab-panel="convolution">
+      <div class="demo-intro" style="margin:0 0 14px;color:var(--text-soft)">Slide and sum: watch y[n] = (x∗h)[n] build up sample by sample.</div>
+      <div data-demo="convolution"></div>
+    </div><div class="demo-panel" data-tab-panel="correlation">
+      <div class="demo-intro" style="margin:0 0 14px;color:var(--text-soft)">Cross-correlation r_xy[ℓ] measures similarity as one signal slides over another.</div>
+      <div data-demo="correlation"></div>
+    </div><div class="demo-panel" data-tab-panel="polezero">
+      <div class="demo-intro" style="margin:0 0 14px;color:var(--text-soft)">Drag poles and zeros on the z-plane and see the frequency response update live.</div>
+      <div data-demo="polezero"></div>
+    </div><div class="demo-panel" data-tab-panel="sampling">
+      <div class="demo-intro" style="margin:0 0 14px;color:var(--text-soft)">Sample a sinusoid and see aliasing appear when you cross the Nyquist rate.</div>
+      <div data-demo="sampling"></div>
+    </div><div class="demo-panel" data-tab-panel="dft">
+      <div class="demo-intro" style="margin:0 0 14px;color:var(--text-soft)">Compute the DFT of a sequence and explore magnitude, phase and the shift property.</div>
+      <div data-demo="dft"></div>
+    </div><div class="demo-panel" data-tab-panel="filter">
+      <div class="demo-intro" style="margin:0 0 14px;color:var(--text-soft)">Design an FIR filter by the window method and inspect its impulse and frequency response.</div>
+      <div data-demo="filter"></div>
+    </div>
+</main>
+<script src="../assets/js/demos.js"></script>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-cols">
+      <div><strong>DSP Online Course</strong><br>Blended learning system</div>
+      <div style="max-width:46ch">A TEMPUS project of the Faculty of Electrical Engineering and Information Technologies, Skopje, with the Faculty of Electrical Engineering and Computer Science, Maribor.</div>
+    </div>
+    <img src="../assets/img/tempus.gif" alt="TEMPUS">
+  </div>
+</footer>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>

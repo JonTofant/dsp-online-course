@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Signali · DSP Online Course</title>
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav">
+    <a class="brand" href="index.html">
+      <span class="mark">∿</span>
+      <span class="brand-txt">DSP<small>Digitalno procesiranje signalov</small></span>
+    </a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span></button>
+    <div class="nav-links">
+      <a href="index.html">Domov</a>
+<a href="tutorial.html" class="active">Tečaji</a>
+<a href="demo.html">Demo</a>
+<a href="exercises.html">Vaje</a>
+<a href="links.html">Povezave</a>
+<a href="contact.html">Kontakt</a>
+
+    </div>
+    <div class="nav-tools">
+      <div class="lang-switch"><a href="../eng/index.html" title="English">EN</a>
+<a href="../slo/index.html" class="active" title="Slovenščina">SL</a>
+<a href="../mac/index.html" title="Македонски">MK</a>
+</div>
+      <button class="icon-btn" data-theme-toggle aria-label="Toggle theme">🌙</button>
+    </div>
+  </nav>
+</header>
+
+<main class="container">
+  <div class="crumbs"><a href="index.html">Domov</a><span>/</span><a href="tutorial.html">Tečaji</a><span>/</span>Signali</div>
+  <div class="tut-layout">
+    <aside class="tut-side"><h4>Poglavja</h4><a href="t_signali1.html" class="active">Signali</a><a href="t_z1.html">Z-transformacija</a><a href="t_sistemi1.html">Diskretni sistemi</a><a href="t_diskretizacija1.html">Vzorčenje</a><a href="t_dft1.html">Diskretna Fourierjeva transformacija</a><a href="t_digitalnifiltri1.html">Digitalni filtri</a></aside>
+    <div>
+      <div class="page-head">
+        <span class="eyebrow">Signali · 2/4</span>
+        <h1 class="page-title">Signali</h1>
+      </div>
+      <article class="tut-article">
+        
+<p><b>SIGNALI: energija in moč</b></p>
+<hr>
+<p>V večini aplikacij signali predstavljajo neke fizikalne veličine, ki nosijo
+energijo ali moč v fizikalnem sistemu (npr. napetost ali tok v električnem
+vezju). To poglavje definira energijo in moč analognih in diskretnih
+signalov.</p>
+
+<p><em><strong>Energija analognega signala</strong></em></p>
+<p><img class="eq" src="../media/Tut_signali2_m_clip_image002.gif" alt="" loading="lazy"> na intervalu
+<img class="eq" src="../media/Tut_signali2_m_clip_image004.gif" alt="" loading="lazy"> je definirana kot:<br>
+<img class="eq" src="../media/Tut_signali2_m_clip_image006.gif" alt="" loading="lazy"></p>
+
+<p><strong><em>Energija diskretnega signala</em></strong></p>
+<p><img class="eq" src="../media/Tut_signali2_m_clip_image008.gif" alt="" loading="lazy"> na intervalu
+<img class="eq" src="../media/Tut_signali2_m_clip_image010.gif" alt="" loading="lazy"> je definirana kot:<br>
+<img class="eq" src="../media/Tut_signali2_m_clip_image012.gif" alt="" loading="lazy"></p>
+
+<p><strong><em>Skupna energija signala</em></strong></p>
+<p><img class="eq" src="../media/Tut_signali2_m_clip_image016.gif" alt="" loading="lazy"> in
+<img class="eq" src="../media/Tut_signali2_m_clip_image018.gif" alt="" loading="lazy"></p>
+
+<p><em><strong>Moč signala (povprečna moč)</strong></em></p>
+<p><img class="eq" src="../media/Tut_signali2_m_clip_image020.gif" alt="" loading="lazy"> in
+<img class="eq" src="../media/Tut_signali2_m_clip_image022.gif" alt="" loading="lazy"></p>
+
+<p>Glede na energijo in moč signala ločimo tri vrste signalov:</p>
+<p>1. <img class="eq" src="../media/Tut_signali2_m_clip_image024.gif" alt="" loading="lazy"> Končna energija in ničelna
+povprečna moč.</p>
+<p>2. <img class="eq" src="../media/Tut_signali2_m_clip_image002_0000.gif" alt="" loading="lazy"> Končna povprečna moč in
+neskončna energija.</p>
+<p>3. <img class="eq" src="../media/Tut_signali2_m_clip_image028.gif" alt="" loading="lazy"> Neskončna povprečna moč in
+neskončna energija.</p>
+
+<p><em>Primeri:</em></p>
+<p><em>1. Signal <img class="eq" src="../media/Tut_signali2_m_clip_image030.gif" alt="" loading="lazy"> je signal s končno
+energijo in ničelno povprečno močjo.</em></p>
+<p><em>2. Signal <img class="eq" src="../media/Tut_signali2_m_clip_image032.gif" alt="" loading="lazy"> ima neskončno
+energijo in povprečno moč 16.</em></p>
+<p><em>3. Signal <img class="eq" src="../media/Tut_signali2_m_clip_image034.gif" alt="" loading="lazy"> ima neskončno tako
+energijo kot povprečno moč.</em></p>
+
+      </article>
+      <div class="pager"><a href="t_signali1.html">← Nazaj</a><a href="t_signali3.html">Naprej →</a></div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-cols">
+      <div><strong>DSP Online Course</strong><br>Kombiniran učni sistem</div>
+      <div style="max-width:46ch">Projekt TEMPUS Fakultete za elektrotehniko in informacijske tehnologije v Skopju s Fakulteto za elektrotehniko, računalništvo in informatiko v Mariboru.</div>
+    </div>
+    <img src="../assets/img/tempus.gif" alt="TEMPUS">
+  </div>
+</footer>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>

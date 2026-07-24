@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Discrete Fourier Transform · DSP Online Course</title>
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav">
+    <a class="brand" href="index.html">
+      <span class="mark">∿</span>
+      <span class="brand-txt">DSP<small>Digital Signal Processing</small></span>
+    </a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span></button>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+<a href="tutorial.html" class="active">Tutorial</a>
+<a href="demo.html">Demos</a>
+<a href="exercises.html">Exercises</a>
+<a href="links.html">Links</a>
+<a href="contact.html">Contact</a>
+
+    </div>
+    <div class="nav-tools">
+      <div class="lang-switch"><a href="../eng/index.html" class="active" title="English">EN</a>
+<a href="../slo/index.html" title="Slovenščina">SL</a>
+<a href="../mac/index.html" title="Македонски">MK</a>
+</div>
+      <button class="icon-btn" data-theme-toggle aria-label="Toggle theme">🌙</button>
+    </div>
+  </nav>
+</header>
+
+<main class="container">
+  <div class="crumbs"><a href="index.html">Home</a><span>/</span><a href="tutorial.html">Tutorial</a><span>/</span>Discrete Fourier Transform</div>
+  <div class="tut-layout">
+    <aside class="tut-side"><h4>Chapters</h4><a href="t_signali1.html">Signals</a><a href="t_z1.html">Z-Transform</a><a href="t_sistemi1.html">Discrete Systems</a><a href="t_diskretizacija1.html">Sampling</a><a href="t_dft1.html" class="active">Discrete Fourier Transform</a><a href="t_digitalnifiltri1.html">Digital Filters</a></aside>
+    <div>
+      <div class="page-head">
+        <span class="eyebrow">Discrete Fourier Transform · 3/3</span>
+        <h1 class="page-title">Discrete Fourier Transform</h1>
+      </div>
+      <article class="tut-article">
+        <p><b>DISCRETE FOURIER TRANSFORM:</b> FFT algorithm </p>
+ <hr>
+ <p>...is used for fast and efficient calculation of DFT. </p>
+ <p>Fast</p>
+ <p>since the number of operations (adding and multiplying) is drastically reduced compared to computing the DFT from its definition </p>
+ <p><strong>Operations By definition</strong><strong> </strong><strong> </strong><strong> </strong><strong>With</strong><strong> </strong><strong>FFT algorithm</strong><strong> </strong> <br>
+ adding <img class="eq" src="../media/Tut_dft3_e_clip_image002.gif" alt="1" loading="lazy"> <img class="eq" src="../media/Tut_dft3_e_clip_image004.gif" alt="2" loading="lazy"></p>
+ <p>multiplying <img class="eq" src="../media/Tut_dft3_e_clip_image006.gif" alt="3" loading="lazy"> <img class="eq" src="../media/Tut_dft3_e_clip_image008.gif" alt="4" loading="lazy"></p>
+ <p><strong>&nbsp;</strong><strong>efficient</strong><br>
+ <br>
+ since the same algorithm can be used for calculating both the forward and the inverse transform. The input signal should be sorted in binary inversion. In the case of calculating IDFT, the input and the output signals should be conjugated and divided by <img class="eq" src="../media/Tut_dft3_e_clip_image010.gif" alt="5" loading="lazy">. </p>
+ <p><strong>Idea</strong><strong> </strong></p>
+ <p>The basic idea of FFT algorithms is to calulate many DFTs for a shorter signals rather than one DFT of the N-length signal </p>
+ <p>The basic algorithm works with signals of length type <img class="eq" src="../media/Tut_dft3_e_clip_image012.gif" alt="7" loading="lazy">.<br>
+ The signal is divided into two half-length signals.<br>
+ The first signal is: </p>
+ <p>&nbsp;<img class="eq" src="../media/Tut_dft3_e_clip_image014.gif" alt="8" loading="lazy"></p>
+ <p> which contains the even-indexed samples of <img class="eq" src="../media/Tut_dft3_e_clip_image016.gif" alt="9" loading="lazy">, and the second signal is </p>
+ <p><img class="eq" src="../media/Tut_dft3_e_clip_image018.gif" alt="11" loading="lazy">&nbsp;</p>
+ <p> which contains the odd-indexed samples from <img class="eq" src="../media/Tut_dft3_e_clip_image016_0000.gif" alt="10" loading="lazy">.<br>
+ The following relations are used for the reconstruction of all <img class="eq" src="../media/Tut_dft3_e_clip_image010_0000.gif" alt="6" loading="lazy">&nbsp;samples from <img class="eq" src="../media/Tut_dft3_e_clip_image021.gif" alt="12" loading="lazy">&nbsp;with the help of <img class="eq" src="../media/Tut_dft3_e_clip_image023.gif" alt="13" loading="lazy">&nbsp;and <img class="eq" src="../media/Tut_dft3_e_clip_image025.gif" alt="14" loading="lazy">:</p>
+ <p><img class="eq" src="../media/Tut_dft3_m_image030.gif" alt="dft_3_19" loading="lazy"></p>
+ <p>The last two relations are known as <strong>butterfly,</strong><strong> </strong>they are basic building blocks of the &nbsp;FFT algorithm.</p>
+      </article>
+      <div class="pager"><a href="t_dft2.html">← Previous</a><a href="t_digitalnifiltri1.html">Next →</a></div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-cols">
+      <div><strong>DSP Online Course</strong><br>Blended learning system</div>
+      <div style="max-width:46ch">A TEMPUS project of the Faculty of Electrical Engineering and Information Technologies, Skopje, with the Faculty of Electrical Engineering and Computer Science, Maribor.</div>
+    </div>
+    <img src="../assets/img/tempus.gif" alt="TEMPUS">
+  </div>
+</footer>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>

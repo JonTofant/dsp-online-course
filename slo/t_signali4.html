@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Signali · DSP Online Course</title>
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav">
+    <a class="brand" href="index.html">
+      <span class="mark">∿</span>
+      <span class="brand-txt">DSP<small>Digitalno procesiranje signalov</small></span>
+    </a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span></button>
+    <div class="nav-links">
+      <a href="index.html">Domov</a>
+<a href="tutorial.html" class="active">Tečaji</a>
+<a href="demo.html">Demo</a>
+<a href="exercises.html">Vaje</a>
+<a href="links.html">Povezave</a>
+<a href="contact.html">Kontakt</a>
+
+    </div>
+    <div class="nav-tools">
+      <div class="lang-switch"><a href="../eng/index.html" title="English">EN</a>
+<a href="../slo/index.html" class="active" title="Slovenščina">SL</a>
+<a href="../mac/index.html" title="Македонски">MK</a>
+</div>
+      <button class="icon-btn" data-theme-toggle aria-label="Toggle theme">🌙</button>
+    </div>
+  </nav>
+</header>
+
+<main class="container">
+  <div class="crumbs"><a href="index.html">Domov</a><span>/</span><a href="tutorial.html">Tečaji</a><span>/</span>Signali</div>
+  <div class="tut-layout">
+    <aside class="tut-side"><h4>Poglavja</h4><a href="t_signali1.html" class="active">Signali</a><a href="t_z1.html">Z-transformacija</a><a href="t_sistemi1.html">Diskretni sistemi</a><a href="t_diskretizacija1.html">Vzorčenje</a><a href="t_dft1.html">Diskretna Fourierjeva transformacija</a><a href="t_digitalnifiltri1.html">Digitalni filtri</a></aside>
+    <div>
+      <div class="page-head">
+        <span class="eyebrow">Signali · 4/4</span>
+        <h1 class="page-title">Signali</h1>
+      </div>
+      <article class="tut-article">
+        
+<p><b>SIGNALI: nekateri posebni signali</b></p>
+<hr>
+<p>Nekateri signali so zelo pomembni, ker so gradniki množice drugih signalov.
+Taki signali so: realni eksponentni signali, kompleksni eksponentni signali,
+Diracov impulz in Heavisideov signal.</p>
+
+<p>1. Eksponentni signal (ZČ)</p>
+<p>Najprej obravnavajmo signale naslednje oblike:</p>
+<p><img class="eq" src="../media/Tut_signali4_m_clip_image002.gif" alt="" loading="lazy"> kjer
+<img class="eq" src="../media/Tut_signali4_m_clip_image004.gif" alt="" loading="lazy"> in
+<img class="eq" src="../media/Tut_signali4_m_clip_image006.gif" alt="" loading="lazy"></p>
+<p>Glede na konstanto <i>s</i> ločimo tri različne primere:</p>
+
+<p><em>realni eksponentni signal</em></p>
+<p>... je signal <img class="eq" src="../media/Tut_signali4_m_clip_image010.gif" alt="" loading="lazy">
+(<img class="eq" src="../media/Tut_signali4_m_clip_image012.gif" alt="" loading="lazy">). Če
+<img class="eq" src="../media/Tut_signali4_m_clip_image016.gif" alt="" loading="lazy">, konvergira, če
+<img class="eq" src="../media/Tut_signali4_m_clip_image018.gif" alt="" loading="lazy">, divergira.</p>
+
+<p><em>imaginarni eksponentni signal</em></p>
+<p>... je signal <img class="eq" src="../media/Tut_signali4_m_clip_image020.gif" alt="" loading="lazy">
+(<img class="eq" src="../media/Tut_signali4_m_clip_image022.gif" alt="" loading="lazy">).</p>
+<p>Periodičen je z osnovno periodo <img class="eq" src="../media/Tut_signali4_m_clip_image024.gif" alt="" loading="lazy"><br>
+in osnovno frekvenco <img class="eq" src="../media/Tut_signali4_m_clip_image026.gif" alt="" loading="lazy">:</p>
+<p><img class="eq" src="../media/Tut_signali4_m_clip_image030.gif" alt="" loading="lazy"> =
+<img class="eq" src="../media/Tut_signali4_m_clip_image028.gif" alt="" loading="lazy"></p>
+<p>Ta signal je linearna kombinacija dveh periodičnih signalov z enako osnovno
+periodo. Imenujemo ga <img class="eq" src="../media/image002.gif" alt="" loading="lazy"> sinusni signal. Ta signal lahko
+predstavimo kot linearno kombinacijo dveh imaginarnih eksponentnih signalov:<br>
+<img class="eq" src="../media/Tut_signali4_m_clip_image037.gif" alt="" loading="lazy"></p>
+<p>Energija tega signala je neskončna, njegova povprečna moč pa je:</p>
+<p><img class="eq" src="../media/Tut_signali4_m_clip_image045.gif" alt="" loading="lazy"></p>
+
+<p><em>kompleksni eksponentni signal</em></p>
+<p>… je signal <img class="eq" src="../media/Tut_signali4_m_clip_image047.gif" alt="" loading="lazy">. Če σ&lt;0, je to
+pojemajoči sinusni signal, če σ&gt;0, je to naraščajoči sinusni signal.</p>
+<figure><img class="eq" src="../media/Tut_signali4_m_clip_image002.jpg" alt="kompleksni eksponentni" loading="lazy"></figure>
+
+<p>2. Eksponentni signal (DČ)</p>
+<p>Diskretna različica tega signala je<br>
+<img class="eq" src="../media/Tut_signali4_m_clip_image002_0003.gif" alt="" loading="lazy"> kjer
+<img class="eq" src="../media/Tut_signali4_m_clip_image004_0002.gif" alt="" loading="lazy"> in
+<img class="eq" src="../media/Tut_signali4_m_clip_image006_0002.gif" alt="" loading="lazy"></p>
+
+<p><em>Realni eksponentni signal (DČ)</em></p>
+<p>Če je konstanta <img class="eq" src="../media/Tut_signali4_m_clip_image008_0002.gif" alt="" loading="lazy">, potem
+<img class="eq" src="../media/Tut_signali4_m_clip_image010_0002.gif" alt="" loading="lazy">, torej je signal realni
+eksponentni signal. Če <img class="eq" src="../media/Tut_signali4_m_clip_image012_0002.gif" alt="" loading="lazy">, signal
+narašča, če <img class="eq" src="../media/Tut_signali4_m_clip_image014_0000.gif" alt="" loading="lazy">, signal pojema.</p>
+
+<p><em>Imaginarni eksponentni signal (DČ)</em></p>
+<p>je eksponentni signal, kjer <img class="eq" src="../media/Tut_signali4_m_clip_image016_0000.gif" alt="" loading="lazy"><br>
+<img class="eq" src="../media/Tut_signali4_m_clip_image018_0000.gif" alt="" loading="lazy"><br>
+Njegova alternativna oblika je<br>
+<img class="eq" src="../media/Tut_signali4_m_clip_image020_0001.gif" alt="" loading="lazy"><br>
+Signal <img class="eq" src="../media/Tut_signali4_m_clip_image022_0000.gif" alt="" loading="lazy"> je sinusni diskretni
+signal<em>.</em></p>
+<figure><img class="eq" src="../media/Tut_signali4_m_clip_image002_0000.jpg" alt="sinusni diskretni" loading="lazy"></figure>
+
+<p>Med diskretnim in analognim sinusnim signalom je velika razlika. Diskretni
+sinusni signal je periodičen, če velja
+<img class="eq" src="../media/Tut_signali4_m_clip_image002_0004.gif" alt="" loading="lazy">, kjer je <i>N</i> celo
+število.</p>
+
+<p><em>Kompleksni eksponentni signal</em></p>
+<p>... je signal <img class="eq" src="../media/Tut_signali4_m_clip_image002_0003.gif" alt="" loading="lazy"> kjer
+<img class="eq" src="../media/Tut_signali4_m_clip_image002_0005.gif" alt="" loading="lazy"></p>
+<p><img class="eq" src="../media/Tut_signali4_m_clip_image004_0006.gif" alt="" loading="lazy"></p>
+<p>Realni del tega kompleksnega signala je pojemajoči ali naraščajoči sinusni
+diskretni signal.</p>
+
+<p>Eksponentni signali so pomembni, ker:</p>
+<ul>
+  <li>večino zanimivih signalov lahko predstavimo kot superpozicijo eksponentnih
+  signalov;</li>
+  <li>odziv sistema na tak signal je mogoče enostavno določiti;</li>
+  <li>kompleksni eksponentni signali so lastne funkcije LČN (LTI) sistemov.</li>
+</ul>
+
+<p><strong>3. Enotin impulz (DČ)</strong></p>
+<p>Enotin impulz je definiran kot:</p>
+<p><img class="eq" src="../media/Tut_signali4_m_clip_image002_0001.jpg" alt="enotin impulz" loading="lazy"></p>
+
+<p><strong>4. Enotina stopnica (DČ)</strong></p>
+<p>Enotina stopnica je definirana kot:</p>
+<p><img class="eq" src="../media/Tut_signali4_m_clip_image002_0002.jpg" alt="enotina stopnica" loading="lazy"></p>
+<p>Prejšnja dva signala sta povezana:<br>
+<img class="eq" src="../media/Tut_signali4_m_clip_image002_0006.gif" alt="" loading="lazy"></p>
+<p>Pomembna lastnost enotinega impulza:</p>
+<p><img class="eq" src="../media/Tut_signali4_m_clip_image013_0000.gif" alt="" loading="lazy"></p>
+
+<p><strong>5. Diracov impulz in Heavisideov signal (ZČ)</strong></p>
+<p>Obravnavamo naslednja signala – Diracov impulz in Heavisideov signal:</p>
+<p><img class="eq" src="../media/Tut_signali4_m_clip_image002_0003.jpg" alt="dirac heaviside" loading="lazy"></p>
+<p>Ta signala sta povezana:</p>
+<p><img class="eq" src="../media/Tut_signali4_m_clip_image002_0007.gif" alt="" loading="lazy"> in
+<img class="eq" src="../media/Tut_signali4_m_clip_image004_0010.gif" alt="" loading="lazy"></p>
+<p>Pomembna lastnost Diracovega impulza:<br>
+<img class="eq" src="../media/image004.gif" alt="" loading="lazy"></p>
+<p>Če prejšnjo relacijo integriramo na intervalu, ki vsebuje ničlo:</p>
+<p><img class="eq" src="../media/Tut_signali4_m_clip_image014_0001.gif" alt="" loading="lazy">
+<img class="eq" src="../media/image006.gif" alt="" loading="lazy"><img class="eq" src="../media/image008.gif" alt="" loading="lazy"></p>
+<p>Ta dva signala sta posebna, ker:</p>
+<ul>
+  <li>večino zanimivih signalov lahko predstavimo kot njuno superpozicijo;</li>
+  <li>z njima lahko predstavimo signale, ki vsebujejo singularnosti;</li>
+  <li>z odzivom sistema na ta signala lahko poiščemo odziv na poljuben
+  signal.</li>
+</ul>
+
+      </article>
+      <div class="pager"><a href="t_signali3.html">← Nazaj</a><a href="t_z1.html">Naprej →</a></div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-cols">
+      <div><strong>DSP Online Course</strong><br>Kombiniran učni sistem</div>
+      <div style="max-width:46ch">Projekt TEMPUS Fakultete za elektrotehniko in informacijske tehnologije v Skopju s Fakulteto za elektrotehniko, računalništvo in informatiko v Mariboru.</div>
+    </div>
+    <img src="../assets/img/tempus.gif" alt="TEMPUS">
+  </div>
+</footer>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>

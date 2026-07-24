@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diskretna Fourierjeva transformacija · DSP Online Course</title>
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav">
+    <a class="brand" href="index.html">
+      <span class="mark">∿</span>
+      <span class="brand-txt">DSP<small>Digitalno procesiranje signalov</small></span>
+    </a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span></button>
+    <div class="nav-links">
+      <a href="index.html">Domov</a>
+<a href="tutorial.html" class="active">Tečaji</a>
+<a href="demo.html">Demo</a>
+<a href="exercises.html">Vaje</a>
+<a href="links.html">Povezave</a>
+<a href="contact.html">Kontakt</a>
+
+    </div>
+    <div class="nav-tools">
+      <div class="lang-switch"><a href="../eng/index.html" title="English">EN</a>
+<a href="../slo/index.html" class="active" title="Slovenščina">SL</a>
+<a href="../mac/index.html" title="Македонски">MK</a>
+</div>
+      <button class="icon-btn" data-theme-toggle aria-label="Toggle theme">🌙</button>
+    </div>
+  </nav>
+</header>
+
+<main class="container">
+  <div class="crumbs"><a href="index.html">Domov</a><span>/</span><a href="tutorial.html">Tečaji</a><span>/</span>Diskretna Fourierjeva transformacija</div>
+  <div class="tut-layout">
+    <aside class="tut-side"><h4>Poglavja</h4><a href="t_signali1.html">Signali</a><a href="t_z1.html">Z-transformacija</a><a href="t_sistemi1.html">Diskretni sistemi</a><a href="t_diskretizacija1.html">Vzorčenje</a><a href="t_dft1.html" class="active">Diskretna Fourierjeva transformacija</a><a href="t_digitalnifiltri1.html">Digitalni filtri</a></aside>
+    <div>
+      <div class="page-head">
+        <span class="eyebrow">Diskretna Fourierjeva transformacija · 1/3</span>
+        <h1 class="page-title">Diskretna Fourierjeva transformacija</h1>
+      </div>
+      <article class="tut-article">
+        <p><b>DISKRETNA FOURIERJEVA TRANSFORMACIJA:</b> osnovne definicije </p>
+
+ 
+ <hr>
+ 
+ <p><strong>Definicija</strong><strong>:</strong></p>
+
+ 
+ <p>Diskretna Fourierjeva transformacija (DFT) transformira nek diskreten signal kon&#269;ne dolžine v drug diskreten signal enake dolžine, kot je originalen signal. </p>
+
+ 
+ <p>DFT definiramo kot vsoto: </p>
+
+ 
+ <p><img class="eq" src="../media/Tut_dft1_m_image002.gif" alt="df1_1_1" loading="lazy"></p>
+
+ 
+ <p>Inverzno DFT ra&#269;unamo kot: </p>
+
+ 
+ <p><img class="eq" src="../media/Tut_dft1_m_image004.gif" alt="df1_1_2" loading="lazy"></p>
+
+ 
+ <p>Kompleksen faktor </p>
+
+ 
+ <p><img class="eq" src="../media/Tut_dft1_m_image006.gif" alt="df1_1_3" loading="lazy"></p>
+
+ 
+ <p>imenujemo koren enote<strong></strong></p>
+
+ 
+ <p>Uporabljamo naslednjo notacijo: </p>
+
+ 
+ <p><img class="eq" src="../media/Tut_dft1_m_image008.gif" alt="df1_1_4" loading="lazy"></p>
+
+ 
+ <p><strong>DFT periodi&#269;nega signala</strong><strong> </strong></p>
+
+ 
+ <p>&#268;e signal&nbsp;<img class="eq" src="../media/Tut_dft1_m_image020.gif" alt="df1_1_11" loading="lazy">, kon&#269;ne dolžine N
+periodi&#269;no raz&scaron;irimo s periodo&nbsp;&nbsp; vzorcev, potem je DFT
+periodi&#269;no raz&scaron;irjenega signala enak DFT-ju
+neraz&scaron;irjenega signala za k=0&hellip;N-1 zaradi periodi&#269;nosti korena enote:</p>
+
+ 
+ <p><img class="eq" src="../media/Tut_dft1_m_image012.gif" alt="df1_1_7" loading="lazy"></p>
+
+ 
+ <p><img class="eq" src="../media/Tut_dft1_m_image016.gif" alt="df1_1_9" loading="lazy"><br>
+
+ <img class="eq" src="../media/Tut_dft1_m_image018.gif" alt="df1_1_10" loading="lazy"> </p>
+
+ 
+ <p><strong>Matri&#269;na oblika DFT</strong><strong></strong></p>
+
+ 
+ <p>&#268;e zapi&scaron;emo signala kon&#269;nih dolžin&nbsp;<img class="eq" src="../media/Tut_dft1_m_image020.gif" alt="df1_1_11" loading="lazy"> in <img class="eq" src="../media/Tut_dft1_m_image022.gif" alt="df1_1_13" loading="lazy"> kot vektorja: </p>
+
+ 
+ <p><img class="eq" src="../media/Tut_dft1_m_image024.gif" alt="df1_1_15" loading="lazy"></p>
+
+ 
+ <p>lahko zapi&scaron;emo DFT in IDFT v matri&#269;ni obliki: </p>
+
+ 
+ <p><img class="eq" src="../media/Tut_dft1_m_image026.gif" alt="df1_1_16" loading="lazy"></p>
+
+ 
+ <p>kjer je transformacijska matrika&nbsp;<strong>T</strong><strong></strong>: </p>
+
+ 
+ <p><img class="eq" src="../media/Tut_dft1_e_clip_image026.gif" alt="14" loading="lazy">&nbsp; &#1072; <img class="eq" src="../media/Tut_dft1_e_clip_image028.gif" alt="15" loading="lazy"></p>
+
+ 
+ <p>Odnos med matrikama je naslednji:</p>
+
+ 
+ <p><img class="eq" src="../media/Tut_dft1_m_image030.gif" alt="df1_1_18" loading="lazy"></p>
+
+ 
+ <p><strong>Parseval-ova identiteta</strong></p>
+
+ 
+ <p>&hellip;podaja razmerje med energijama signala, izra&#269;unanima v &#269;asovnem prostoru in v transformiranem prostoru:</p>
+
+ 
+ <p><img class="eq" src="../media/Tut_dft1_m_image032.gif" alt="df1_1_19" loading="lazy"></p>
+
+ 
+ <p><strong>Povezava med DFT signala kon&#269;ne dolžine in njegovim frekven&#269;nim spektrom</strong><strong></strong></p>
+
+ 
+ <p>Frekven&#269;ni spekter diskretnega signala je&nbsp;<img class="eq" src="../media/Tut_dft1_m_image034.gif" alt="df1_1_20" loading="lazy"><br>
+DFT diskretnega signala je&nbsp;<img class="eq" src="../media/Tut_dft1_m_image036.gif" alt="df1_1_21" loading="lazy">&nbsp; <br>
+Iz teh dveh ena&#269;b lahko najdemo povezavo:</p>
+
+ 
+ <p><img class="eq" src="../media/Tut_dft1_m_image038.gif" alt="df1_1_22" loading="lazy"></p>
+
+ 
+ <p><strong>Signal</strong><strong><img class="eq" src="../media/Tut_dft1_m_image022_0000.gif" alt="df1_1_14" loading="lazy">, ki je N-to&#269;kovni DFT signala kon&#269;ne dolžine</strong><strong></strong><strong><img class="eq" src="../media/Tut_dft1_m_image020_0000.gif" alt="df1_1_12" loading="lazy"></strong><strong>, je enak N enakomerno porazdeljenim vrednostim iz frekven&#269;nega spektra signala</strong><strong> </strong><strong><img class="eq" src="../media/Tut_dft1_m_image020_0000.gif" alt="df1_1_12" loading="lazy"></strong>, izra&#269;unanega za naslednje frekvence:<strong> </strong><strong><img class="eq" src="../media/Tut_dft1_m_image043.gif" alt="df1_1_23" loading="lazy"></strong><strong> </strong></p>
+
+ 
+ <p>Razlika med dvema sosednjima frekvencama dolo&#269;a lo&#269;ljivost DFT frekven&#269;nega spektra </p>
+
+ 
+ <p><img class="eq" src="../media/Tut_dft1_m_image045.gif" alt="df1_1_24" loading="lazy"></p>
+
+ 
+ <p>Sodi in lihi diskretni signali </p>
+
+ 
+ <p>&#268;e zapi&scaron;emo kongruenco n mod N kot &lt;n&gt;<sub>N</sub>, potem sta sodi in lihi del obi&#269;ajnega diskretnega signala naslednja: </p>
+
+ 
+ <p>sodi del signala: <img class="eq" src="../media/Tut_dft1_m_image053.gif" alt="df1_1_28" loading="lazy"><br>
+lihi del signala: <img class="eq" src="../media/Tut_dft1_m_image055.gif" alt="df1_1_29" loading="lazy"></p>
+
+ 
+ <p>Iz zgornjih ena&#269;b vidimo, da sodi signali zadostijo</p>
+
+ 
+ <p><img class="eq" src="../media/Tut_dft1_m_image049.gif" alt="df1_1_26" loading="lazy"></p>
+
+ 
+ <p>in lihi signali zadostijo</p>
+
+ 
+ <p><img class="eq" src="../media/Tut_dft1_m_image051.gif" alt="df1_1_27" loading="lazy"></p>
+      </article>
+      <div class="pager"><a href="t_diskretizacija5.html">← Nazaj</a><a href="t_dft2.html">Naprej →</a></div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-cols">
+      <div><strong>DSP Online Course</strong><br>Kombiniran učni sistem</div>
+      <div style="max-width:46ch">Projekt TEMPUS Fakultete za elektrotehniko in informacijske tehnologije v Skopju s Fakulteto za elektrotehniko, računalništvo in informatiko v Mariboru.</div>
+    </div>
+    <img src="../assets/img/tempus.gif" alt="TEMPUS">
+  </div>
+</footer>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>

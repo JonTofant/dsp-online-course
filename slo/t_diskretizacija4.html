@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vzorčenje · DSP Online Course</title>
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav">
+    <a class="brand" href="index.html">
+      <span class="mark">∿</span>
+      <span class="brand-txt">DSP<small>Digitalno procesiranje signalov</small></span>
+    </a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span></button>
+    <div class="nav-links">
+      <a href="index.html">Domov</a>
+<a href="tutorial.html" class="active">Tečaji</a>
+<a href="demo.html">Demo</a>
+<a href="exercises.html">Vaje</a>
+<a href="links.html">Povezave</a>
+<a href="contact.html">Kontakt</a>
+
+    </div>
+    <div class="nav-tools">
+      <div class="lang-switch"><a href="../eng/index.html" title="English">EN</a>
+<a href="../slo/index.html" class="active" title="Slovenščina">SL</a>
+<a href="../mac/index.html" title="Македонски">MK</a>
+</div>
+      <button class="icon-btn" data-theme-toggle aria-label="Toggle theme">🌙</button>
+    </div>
+  </nav>
+</header>
+
+<main class="container">
+  <div class="crumbs"><a href="index.html">Domov</a><span>/</span><a href="tutorial.html">Tečaji</a><span>/</span>Vzorčenje</div>
+  <div class="tut-layout">
+    <aside class="tut-side"><h4>Poglavja</h4><a href="t_signali1.html">Signali</a><a href="t_z1.html">Z-transformacija</a><a href="t_sistemi1.html">Diskretni sistemi</a><a href="t_diskretizacija1.html" class="active">Vzorčenje</a><a href="t_dft1.html">Diskretna Fourierjeva transformacija</a><a href="t_digitalnifiltri1.html">Digitalni filtri</a></aside>
+    <div>
+      <div class="page-head">
+        <span class="eyebrow">Vzorčenje · 4/5</span>
+        <h1 class="page-title">Vzorčenje</h1>
+      </div>
+      <article class="tut-article">
+        <p><b>VZOR&#268;ENJE ANALOGNIH SIGNALOV:</b><strong> rekonstrukcija analognega signala</strong></p>
+
+ 
+ <hr>
+ <p><strong><em><u>Hipoteza</u></em></strong><strong><u>:</u></strong><strong> </strong><img class="eq" src="../media/Tut_diskretizacija4_m_image002.gif" alt="dis_4_1" loading="lazy"> je analogen signal s frekven&#269;no omejenim spektrom. Diskreten signal <img class="eq" src="../media/Tut_diskretizacija4_m_image006.gif" alt="dis_4_4" loading="lazy"> dobimo z vzor&#269;enjem signala <img class="eq" src="../media/Tut_diskretizacija4_m_image002.gif" alt="dis_4_1" loading="lazy"> s periodo vzor&#269;enja<strong> </strong><img class="eq" src="../media/Tut_diskretizacija4_m_image004.gif" alt="dis_4_3" loading="lazy">.</p>
+
+ <p>Ta dva signala sta povezana z naslednjo interpolacijsko ena&#269;bo<strong>:</strong><strong> </strong></p>
+
+ <p><strong><img class="eq" src="../media/Tut_diskretizacija4_e_clip_image008.gif" alt="7" loading="lazy"></strong><strong> </strong></p>
+
+ <p><strong>&nbsp;</strong><strong>Signal</strong><strong><img class="eq" src="../media/Tut_diskretizacija4_m_image002_0000.gif" alt="dis_4_2" loading="lazy"> lahko rekonstruiramo za vsako vrednost</strong><strong></strong><strong><img class="eq" src="../media/Tut_diskretizacija4_m_image011.gif" alt="dis_4_7" loading="lazy"> iz njegovih diskretnih vzorcev</strong><strong></strong><strong> </strong><strong><img class="eq" src="../media/Tut_diskretizacija4_m_image006_0000.gif" alt="dis_4_5" loading="lazy"></strong>.<strong> </strong></p>
+
+ <p>Enak rezultat, z dolo&#269;eno &#269;asovno zakasnitvijo, lahko dobimo, &#269;e impulzni signal&nbsp;<img class="eq" src="../media/Tut_diskretizacija4_e_clip_image002_0002.gif" alt="20" loading="lazy"> filtriramo z idealnim nizkopasovnim sitom, ki ima naslednjo frekven&#269;no karakteristiko:</p>
+
+ <p><img class="eq" src="../media/Tut_diskretizacija4_e_clip_image004_0001.gif" alt="19" loading="lazy"></p>
+
+ <p>Izhodni signal je konvolucija med impulznim signalom in impulznim odzivom sita:</p>
+
+ <p><img class="eq" src="../media/Tut_diskretizacija4_e_clip_image006_0000.gif" alt="18" loading="lazy"></p>
+
+ <p>Opombe:</p>
+
+ <ul>
+
+ <li>Kadar uporabljamo interpolacijsko ena&#269;bo za izra&#269;un analognega signala za dano vrednost t, moramo poznati diskreten signal za <img class="eq" src="../media/Tut_diskretizacija4_e_clip_image008_0000.gif" alt="17" loading="lazy">;</li>
+
+ <li>Vsak realen signal ima kon&#269;no dolžino, kar posledi&#269;no pomeni, da njegov spekter nikoli ni omejen;</li>
+
+ <li>Izra&#269;un ne more te&#269;i v realnem &#269;asu;</li>
+
+ </ul>
+      </article>
+      <div class="pager"><a href="t_diskretizacija3.html">← Nazaj</a><a href="t_diskretizacija5.html">Naprej →</a></div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-cols">
+      <div><strong>DSP Online Course</strong><br>Kombiniran učni sistem</div>
+      <div style="max-width:46ch">Projekt TEMPUS Fakultete za elektrotehniko in informacijske tehnologije v Skopju s Fakulteto za elektrotehniko, računalništvo in informatiko v Mariboru.</div>
+    </div>
+    <img src="../assets/img/tempus.gif" alt="TEMPUS">
+  </div>
+</footer>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>

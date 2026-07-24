@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vzorčenje · DSP Online Course</title>
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav">
+    <a class="brand" href="index.html">
+      <span class="mark">∿</span>
+      <span class="brand-txt">DSP<small>Digitalno procesiranje signalov</small></span>
+    </a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span></button>
+    <div class="nav-links">
+      <a href="index.html">Domov</a>
+<a href="tutorial.html" class="active">Tečaji</a>
+<a href="demo.html">Demo</a>
+<a href="exercises.html">Vaje</a>
+<a href="links.html">Povezave</a>
+<a href="contact.html">Kontakt</a>
+
+    </div>
+    <div class="nav-tools">
+      <div class="lang-switch"><a href="../eng/index.html" title="English">EN</a>
+<a href="../slo/index.html" class="active" title="Slovenščina">SL</a>
+<a href="../mac/index.html" title="Македонски">MK</a>
+</div>
+      <button class="icon-btn" data-theme-toggle aria-label="Toggle theme">🌙</button>
+    </div>
+  </nav>
+</header>
+
+<main class="container">
+  <div class="crumbs"><a href="index.html">Domov</a><span>/</span><a href="tutorial.html">Tečaji</a><span>/</span>Vzorčenje</div>
+  <div class="tut-layout">
+    <aside class="tut-side"><h4>Poglavja</h4><a href="t_signali1.html">Signali</a><a href="t_z1.html">Z-transformacija</a><a href="t_sistemi1.html">Diskretni sistemi</a><a href="t_diskretizacija1.html" class="active">Vzorčenje</a><a href="t_dft1.html">Diskretna Fourierjeva transformacija</a><a href="t_digitalnifiltri1.html">Digitalni filtri</a></aside>
+    <div>
+      <div class="page-head">
+        <span class="eyebrow">Vzorčenje · 3/5</span>
+        <h1 class="page-title">Vzorčenje</h1>
+      </div>
+      <article class="tut-article">
+        <p><b>VZOR&#268;ENJE ANALOGNIH SIGNALOV:&nbsp;<strong>razmerje med frekven&#269;nim spektrom analognega signala in pripadajo&#269;ega diskretnega signala</strong></b></p>
+
+ <hr>
+1.&nbsp;<strong><em><u>Hipoteza</u></em></strong>: Frekven&#269;ni spekter analognega signala je neomejen 
+ <p><strong>Frekven&#269;ni spekter diskretnega signala je razli&#269;en od spektra analognega signala:</strong><strong> </strong></p>
+
+ <p><strong>&nbsp;&nbsp; <img class="eq" src="../media/Tut_diskretizacija3_m_image002.gif" alt="dis_3_1" loading="lazy"> <img class="eq" src="../media/Tut_diskretizacija3_m_image004.gif" alt="dis_3_2" loading="lazy"> <img class="eq" src="../media/Tut_diskretizacija3_m_image006.gif" alt="dis_3_3" loading="lazy"></strong></p>
+
+ <p><strong>Ni mogo&#269;e rekonstruirati analognega signala iz njegovih diskretnih vzorcev</strong><strong><img class="eq" src="../media/Tut_diskretizacija3_m_image008.gif" alt="dis_3_4" loading="lazy"></strong></p>
+
+ <p><strong>2.&nbsp;<em><u>Hipoteza</u>:&nbsp;</em></strong>Frekven&#269;ni spekter analognega signala je frekven&#269;no omejen </p>
+
+ <p><strong>Frekven&#269;ni spekter diskretnega signala je lahko identi&#269;en (za frekvence</strong><strong><img class="eq" src="../media/Tut_diskretizacija3_m_image010.gif" alt="dis_3_7" loading="lazy"></strong><strong>) spektru analognega signala</strong><strong> </strong></p>
+
+ <p><strong><img class="eq" src="../media/Tut_diskretizacija3_m_image012.gif" alt="dis_3_8" loading="lazy"></strong></p>
+
+ <p><strong>Analogen signal je popolnoma dolo&#269;en z diskretnimi vrednostmi</strong><strong><img class="eq" src="../media/Tut_diskretizacija3_m_image008_0000.gif" alt="dis_3_5" loading="lazy"> &#269;e in samo &#269;e vzor&#269;imo analogni signal s periodo vzor&#269;enja, katera zadosti:</strong><strong></strong><img class="eq" src="../media/Tut_diskretizacija3_m_image015.gif" alt="dis_3_9" loading="lazy"></p>
+
+ <p><strong>&nbsp;</strong></p>
+      </article>
+      <div class="pager"><a href="t_diskretizacija2.html">← Nazaj</a><a href="t_diskretizacija4.html">Naprej →</a></div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-cols">
+      <div><strong>DSP Online Course</strong><br>Kombiniran učni sistem</div>
+      <div style="max-width:46ch">Projekt TEMPUS Fakultete za elektrotehniko in informacijske tehnologije v Skopju s Fakulteto za elektrotehniko, računalništvo in informatiko v Mariboru.</div>
+    </div>
+    <img src="../assets/img/tempus.gif" alt="TEMPUS">
+  </div>
+</footer>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>

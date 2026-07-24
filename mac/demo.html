@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="mk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Демо · DSP Online Course</title>
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav">
+    <a class="brand" href="index.html">
+      <span class="mark">∿</span>
+      <span class="brand-txt">DSP<small>Дигитално процесирање сигнали</small></span>
+    </a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span></button>
+    <div class="nav-links">
+      <a href="index.html">Дома</a>
+<a href="tutorial.html">Курс</a>
+<a href="demo.html" class="active">Демо</a>
+<a href="exercises.html">Задачи</a>
+<a href="links.html">Врски</a>
+<a href="contact.html">Контакт</a>
+
+    </div>
+    <div class="nav-tools">
+      <div class="lang-switch"><a href="../eng/index.html" title="English">EN</a>
+<a href="../slo/index.html" title="Slovenščina">SL</a>
+<a href="../mac/index.html" class="active" title="Македонски">MK</a>
+</div>
+      <button class="icon-btn" data-theme-toggle aria-label="Toggle theme">🌙</button>
+    </div>
+  </nav>
+</header>
+
+<main class="container">
+  <div class="crumbs"><a href="index.html">Дома</a><span>/</span>Демо</div>
+  <div class="page-head">
+    <span class="eyebrow">Демо</span>
+    <h1 class="page-title">Интерактивни демонстрации</h1>
+    <hr class="rule">
+  </div>
+  <div class="notice"><span class="i">ℹ️</span><span>Овие интерактивни алатки ги заменуваат првобитните Java/Flash демонстрации и работат во секој модерен прелистувач — без додатоци.</span></div>
+  <div class="demo-tabs" data-tabs><button data-tab="convolution">Конволуција</button><button data-tab="correlation">Корелација</button><button data-tab="polezero">Пол-Нула</button><button data-tab="sampling">Дискретизација</button><button data-tab="dft">Својства на DFT</button><button data-tab="filter">Дизајн на филтри</button></div>
+  <div class="demo-panel" data-tab-panel="convolution">
+      <div class="demo-intro" style="margin:0 0 14px;color:var(--text-soft)">Поместување и сума: гледајте како настанува y[n] = (x∗h)[n].</div>
+      <div data-demo="convolution"></div>
+    </div><div class="demo-panel" data-tab-panel="correlation">
+      <div class="demo-intro" style="margin:0 0 14px;color:var(--text-soft)">Крстена корелација r_xy[ℓ] ја мери сличноста.</div>
+      <div data-demo="correlation"></div>
+    </div><div class="demo-panel" data-tab-panel="polezero">
+      <div class="demo-intro" style="margin:0 0 14px;color:var(--text-soft)">Влечете полови и нули по z-рамнината.</div>
+      <div data-demo="polezero"></div>
+    </div><div class="demo-panel" data-tab-panel="sampling">
+      <div class="demo-intro" style="margin:0 0 14px;color:var(--text-soft)">Семплирајте синусоида и гледајте алијасинг.</div>
+      <div data-demo="sampling"></div>
+    </div><div class="demo-panel" data-tab-panel="dft">
+      <div class="demo-intro" style="margin:0 0 14px;color:var(--text-soft)">Пресметајте DFT на секвенца.</div>
+      <div data-demo="dft"></div>
+    </div><div class="demo-panel" data-tab-panel="filter">
+      <div class="demo-intro" style="margin:0 0 14px;color:var(--text-soft)">Дизајнирајте FIR филтер со метода на прозорци.</div>
+      <div data-demo="filter"></div>
+    </div>
+</main>
+<script src="../assets/js/demos.js"></script>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-cols">
+      <div><strong>DSP Online Course</strong><br>Комбиниран систем на учење</div>
+      <div style="max-width:46ch">TEMPUS проект на Факултетот за електротехника и информациски технологии во Скопје, со Факултетот за електротехника, сметачство и информатика во Марибор.</div>
+    </div>
+    <img src="../assets/img/tempus.gif" alt="TEMPUS">
+  </div>
+</footer>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>

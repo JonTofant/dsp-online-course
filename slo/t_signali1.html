@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Signali · DSP Online Course</title>
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav">
+    <a class="brand" href="index.html">
+      <span class="mark">∿</span>
+      <span class="brand-txt">DSP<small>Digitalno procesiranje signalov</small></span>
+    </a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span></button>
+    <div class="nav-links">
+      <a href="index.html">Domov</a>
+<a href="tutorial.html" class="active">Tečaji</a>
+<a href="demo.html">Demo</a>
+<a href="exercises.html">Vaje</a>
+<a href="links.html">Povezave</a>
+<a href="contact.html">Kontakt</a>
+
+    </div>
+    <div class="nav-tools">
+      <div class="lang-switch"><a href="../eng/index.html" title="English">EN</a>
+<a href="../slo/index.html" class="active" title="Slovenščina">SL</a>
+<a href="../mac/index.html" title="Македонски">MK</a>
+</div>
+      <button class="icon-btn" data-theme-toggle aria-label="Toggle theme">🌙</button>
+    </div>
+  </nav>
+</header>
+
+<main class="container">
+  <div class="crumbs"><a href="index.html">Domov</a><span>/</span><a href="tutorial.html">Tečaji</a><span>/</span>Signali</div>
+  <div class="tut-layout">
+    <aside class="tut-side"><h4>Poglavja</h4><a href="t_signali1.html" class="active">Signali</a><a href="t_z1.html">Z-transformacija</a><a href="t_sistemi1.html">Diskretni sistemi</a><a href="t_diskretizacija1.html">Vzorčenje</a><a href="t_dft1.html">Diskretna Fourierjeva transformacija</a><a href="t_digitalnifiltri1.html">Digitalni filtri</a></aside>
+    <div>
+      <div class="page-head">
+        <span class="eyebrow">Signali · 1/4</span>
+        <h1 class="page-title">Signali</h1>
+      </div>
+      <article class="tut-article">
+        
+<p><b>SIGNALI: <strong>klasifikacija signalov</strong></b></p>
+<hr>
+<p>Zanimajo nas matematične metode za opis signalov pri analizi in načrtovanju
+sistemov.<br>
+Signali vsebujejo neko informacijo.<br>
+Sistemi delujejo na vhodne signale in tvorijo izhodne signale.<br>
+Signale lahko klasificiramo na več načinov, obravnavali pa bomo le najpogostejšo
+klasifikacijo.</p>
+
+<p><strong><em>1. Analogni in diskretni signali</em></strong></p>
+<p>Signali so lahko analogni (ZČ): tok v električnih vezjih, trajektorija
+vesoljskega plovila ...</p>
+<p>Signali so lahko diskretni (DČ): slikovni elementi, rast populacije vsaka
+štiri leta ...</p>
+<figure><img class="eq" src="../media/Tut_signali1_m_clip_image002.jpg" alt="analogni in diskretni signal" loading="lazy">
+<figcaption>slika 1. analogni in diskretni signal</figcaption></figure>
+
+<p>Večina realnih signalov je analognih: napetost, tok, tlak, temperatura,
+hitrost ...<br>
+Neodvisna spremenljivka teh signalov zavzema zvezne vrednosti.<br>
+Za analogne signale bomo uporabljali naslednji zapis:<br>
+<img class="eq" src="../media/Tut_signali1_m_clip_image007.gif" alt="" loading="lazy"> – analogni signal&nbsp;
+<img class="eq" src="../media/Tut_signali1_m_clip_image009.gif" alt="" loading="lazy"> – neodvisna spremenljivka
+<img class="eq" src="../media/Tut_signali1_m_clip_image011.gif" alt="" loading="lazy"></p>
+
+<p>Diskretni signali so lahko diskretni po naravi ali pa jih dobimo iz analognih
+signalov z vzorčenjem (diskretizacijo).<br>
+Neodvisna spremenljivka diskretnih signalov zavzema samo celoštevilske
+vrednosti.<br>
+Za diskretne signale bomo uporabljali naslednji zapis:<br>
+<img class="eq" src="../media/Tut_signali1_m_clip_image013.gif" alt="" loading="lazy"> – diskretni signal&nbsp;
+<img class="eq" src="../media/Tut_signali1_m_clip_image015.gif" alt="" loading="lazy"> – neodvisna spremenljivka
+<img class="eq" src="../media/Tut_signali1_m_clip_image017.gif" alt="" loading="lazy"></p>
+
+<p>Pomembno je vedeti, da se sistemi za obdelavo analognih signalov razlikujejo
+od sistemov za obdelavo diskretnih signalov.</p>
+
+<p><strong><em>2. Enodimenzionalni in N-dimenzionalni signali</em></strong></p>
+<p>Signal lahko opišemo s funkcijo, ki je odvisna od ene ali več neodvisnih
+spremenljivk. Tako so signali lahko enodimenzionalni (1D, odvisni od ene
+neodvisne spremenljivke), dvodimenzionalni (2D, odvisni od dveh neodvisnih
+spremenljivk), N-dimenzionalni ...<br>
+Na naslednji sliki je prikazan EKG signal. Je primer 1D signala.</p>
+<figure><img class="eq" src="../media/Tut_signali1_m_clip_image002.gif" alt="EKG" loading="lazy">
+<figcaption>slika 2: primer enodimenzionalnega signala</figcaption></figure>
+
+<p>Naslednja slika prikazuje sliko in njeno digitalno predstavitev. Ta slika je
+sestavljena iz 302×435 slikovnih elementov (pikslov), od katerih je vsak
+predstavljen s tremi števili (vrednosti R, G in B), ki določajo barvo. Signal je
+tako predstavljen z matriko <i>c</i>[<i>n</i>,<i>m</i>], kjer sta <i>n</i> in
+<i>m</i> neodvisni spremenljivki, ki določata lokacijo piksla, <i>c</i> pa je
+barvna matrika z vrednostjo RGB za vsak piksel. Je primer 2D signala.</p>
+<figure><img class="eq" src="../media/Tut_signali1_m_clip_image002_0000.jpg" alt="2D" loading="lazy">
+<figcaption>slika 3: primer dvodimenzionalnega signala</figcaption></figure>
+
+<p>V tem tečaju se bomo osredotočili na 1D signale, ki so odvisni od neodvisne
+spremenljivke – časa.</p>
+
+<p><strong><em>3. Periodični signali</em></strong></p>
+<p>Signal je <strong><em><u>periodičen</u></em></strong>, če premik vzdolž
+abscisne osi za <i>T</i> pozicij (ZČ) oziroma za <i>N</i> pozicij (DČ) ne
+spremeni signala.</p>
+<p><img class="eq" src="../media/Tut_signali1_m_clip_image019.gif" alt="" loading="lazy">&nbsp;&nbsp;in&nbsp;&nbsp;<img class="eq" src="../media/Tut_signali1_m_clip_image021.gif" alt="" loading="lazy"></p>
+<p>Najmanjša vrednost <i>T</i> (ali <i>N</i>), ki zadošča prejšnji enačbi, se
+imenuje osnovna perioda.</p>
+<figure><img class="eq" src="../media/Tut_signali1_m_clip_image002_0001.jpg" alt="periodicnost" loading="lazy">
+<figcaption>slika 4: primer aperiodičnega in periodičnega signala</figcaption></figure>
+
+<p><strong><em>4. Kavzalni in antikavzalni signali</em></strong></p>
+<p><em>Kavzalni signal</em> je signal, definiran za
+<img class="eq" src="../media/Tut_signali1_m_clip_image002_0000.gif" alt="" loading="lazy">(<em></em><img class="eq" src="../media/Tut_signali1_m_clip_image004_0000.gif" alt="" loading="lazy">)
+in je enak nič za
+<img class="eq" src="../media/Tut_signali1_m_clip_image006_0000.gif" alt="" loading="lazy">(<em></em><img class="eq" src="../media/Tut_signali1_m_clip_image008_0000.gif" alt="" loading="lazy">).</p>
+<p><em>Antikavzalni signal</em> je signal, definiran za
+<img class="eq" src="../media/Tut_signali1_m_clip_image006_0000.gif" alt="" loading="lazy">(<img class="eq" src="../media/Tut_signali1_m_clip_image008_0000.gif" alt="" loading="lazy">)
+in je enak nič za
+<img class="eq" src="../media/Tut_signali1_m_clip_image002_0000.gif" alt="" loading="lazy">(<img class="eq" src="../media/Tut_signali1_m_clip_image004_0000.gif" alt="" loading="lazy">).</p>
+<p><em>Dvostranski signal</em> je signal, ki je vsota kavzalnega in
+antikavzalnega signala.</p>
+<figure><img class="eq" src="../media/Tut_signali1_m_clip_image002_0002.jpg" alt="kavzalni" loading="lazy">
+<figcaption>slika 5: primer kavzalnega in antikavzalnega signala</figcaption></figure>
+
+<p><strong><em>5. Sodi in lihi signali</em></strong></p>
+<p>Signal je sod, če velja
+<img class="eq" src="../media/Tut_signali1_m_clip_image002_0002.gif" alt="" loading="lazy">(<img class="eq" src="../media/Tut_signali1_m_clip_image004_0002.gif" alt="" loading="lazy">).<br>
+Signal je lih, če velja
+<img class="eq" src="../media/Tut_signali1_m_clip_image006_0002.gif" alt="" loading="lazy">
+(<img class="eq" src="../media/Tut_signali1_m_clip_image008_0001.gif" alt="" loading="lazy">).</p>
+<figure><img class="eq" src="../media/Tut_signali1_m_clip_image002_0003.jpg" alt="sodi lihi" loading="lazy">
+<figcaption>slika 6: primer sodega in lihega signala</figcaption></figure>
+
+<p>Vsak signal, ki ni sod ali lih, lahko predstavimo kot vsoto enega sodega in
+enega lihega signala<br>
+<img class="eq" src="../media/Tut_signali1_m_clip_image002_0003.gif" alt="" loading="lazy">&nbsp;&nbsp;in&nbsp;&nbsp;<img class="eq" src="../media/Tut_signali1_m_clip_image004_0003.gif" alt="" loading="lazy"></p>
+<p>kjer je <img class="eq" src="../media/Tut_signali1_m_clip_image006_0003.gif" alt="" loading="lazy"> sod in
+<img class="eq" src="../media/Tut_signali1_m_clip_image008_0002.gif" alt="" loading="lazy"> lih<br>
+tj. <img class="eq" src="../media/Tut_signali1_m_clip_image010_0000.gif" alt="" loading="lazy"> je sod in
+<img class="eq" src="../media/Tut_signali1_m_clip_image012.gif" alt="" loading="lazy"> je lih.</p>
+
+      </article>
+      <div class="pager"><span class="disabled">← Nazaj</span><a href="t_signali2.html">Naprej →</a></div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-cols">
+      <div><strong>DSP Online Course</strong><br>Kombiniran učni sistem</div>
+      <div style="max-width:46ch">Projekt TEMPUS Fakultete za elektrotehniko in informacijske tehnologije v Skopju s Fakulteto za elektrotehniko, računalništvo in informatiko v Mariboru.</div>
+    </div>
+    <img src="../assets/img/tempus.gif" alt="TEMPUS">
+  </div>
+</footer>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>

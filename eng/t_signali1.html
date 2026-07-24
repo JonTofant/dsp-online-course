@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Signals · DSP Online Course</title>
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav">
+    <a class="brand" href="index.html">
+      <span class="mark">∿</span>
+      <span class="brand-txt">DSP<small>Digital Signal Processing</small></span>
+    </a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span></button>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+<a href="tutorial.html" class="active">Tutorial</a>
+<a href="demo.html">Demos</a>
+<a href="exercises.html">Exercises</a>
+<a href="links.html">Links</a>
+<a href="contact.html">Contact</a>
+
+    </div>
+    <div class="nav-tools">
+      <div class="lang-switch"><a href="../eng/index.html" class="active" title="English">EN</a>
+<a href="../slo/index.html" title="Slovenščina">SL</a>
+<a href="../mac/index.html" title="Македонски">MK</a>
+</div>
+      <button class="icon-btn" data-theme-toggle aria-label="Toggle theme">🌙</button>
+    </div>
+  </nav>
+</header>
+
+<main class="container">
+  <div class="crumbs"><a href="index.html">Home</a><span>/</span><a href="tutorial.html">Tutorial</a><span>/</span>Signals</div>
+  <div class="tut-layout">
+    <aside class="tut-side"><h4>Chapters</h4><a href="t_signali1.html" class="active">Signals</a><a href="t_z1.html">Z-Transform</a><a href="t_sistemi1.html">Discrete Systems</a><a href="t_diskretizacija1.html">Sampling</a><a href="t_dft1.html">Discrete Fourier Transform</a><a href="t_digitalnifiltri1.html">Digital Filters</a></aside>
+    <div>
+      <div class="page-head">
+        <span class="eyebrow">Signals · 1/4</span>
+        <h1 class="page-title">Signals</h1>
+      </div>
+      <article class="tut-article">
+        <b>
+ SIGNALS: <strong>classification of signals</strong> </b>
+ <hr>
+ <p>We are interested in mathematical 
+ methods used to describe signals for system's analysis and design.<br>
+ Signals contain some kind of information.<br>
+ Systems act on input signals to produce output signals.<br>
+ Signals can be classified in many ways, but we'll consider the most 
+ common classification only.</p>
+ <p><strong><em>1. Analog and Discrete signals</em></strong></p>
+ <p>Signals can be analog (CT): current in electric 
+ circuits, spaceship trajectory...</p>
+ <p>Signals can be discrete (DT): image pixels, 
+ population growth every four years... </p>
+ <p> <img class="eq" src="../media/Tut_signali1_m_clip_image002.jpg" alt="q" loading="lazy"> <br>
+ <br>
+ figure 1. analog and discrete signal</p>
+ <p> <br>
+ Most of the real-world signals are analog: 
+ voltage, current, pressure, temperature, speed,...<br>
+ The independent variable of these signals takes continuous values.<br>
+ We'll use the following denoting for analog signals:<br>
+ <img class="eq" src="../media/Tut_signali1_m_clip_image007.gif" alt="7" loading="lazy">- 
+ analog signal&nbsp; 
+ <img class="eq" src="../media/Tut_signali1_m_clip_image009.gif" alt="9" loading="lazy">- 
+ independent variable 
+ <img class="eq" src="../media/Tut_signali1_m_clip_image011.gif" alt="11" loading="lazy"> </p>
+ <p>Discrete signals can be discrete 
+ by nature or can be obtained from analog signals by sampling 
+ (discretization).<br>
+ The independent variable of discrete signals takes integer values 
+ only.<br>
+ We'll use the following denoting for discrete 
+ signals:<br>
+ 
+ <img class="eq" src="../media/Tut_signali1_m_clip_image013.gif" alt="13" loading="lazy">- 
+ discrete signal&nbsp; 
+ <img class="eq" src="../media/Tut_signali1_m_clip_image015.gif" alt="15" loading="lazy">- 
+ independent variable 
+ <img class="eq" src="../media/Tut_signali1_m_clip_image017.gif" alt="17" loading="lazy"> </p>
+ <p>It is important to know that 
+ systems for processing analog signals are different from systems for 
+ discrete signal's processing.</p>
+ <p><strong><em>2. One-dimensional and N-dimensional 
+ signals</em></strong></p>
+ <p>Signal can be described 
+ using function that depends on one or more independent variables. 
+ Thus signals can be one-dimensional (1D, that depend on one 
+ independent variable), two-dimensional (2D, that depend on two 
+ independent variables), N-dimensional....<br>
+ <br>
+ An EKG signal is shown on the next figure. It is an example of 1D 
+ signal.&nbsp; <br>
+ </p>
+ <p>
+ <img class="eq" src="../media/Tut_signali1_m_clip_image002.gif" alt="2" loading="lazy"><br>
+ &nbsp;&nbsp; figure 2: example of one-dimensional signal</p>
+ <p>Next figure shows an image and its 
+ digital representation. This image is consisted of 302x435 image 
+ elements (pixels), each of them represented with three numbers (R, G 
+ and B value) that define the color. Thus, the signal is represented 
+ by the matrix <i>c</i>[<i>n</i>,<i>m</i>] 
+ where <i>n</i> and
+ <i>m</i> are independent 
+ variables that specify pixel location while
+ <i>c</i> is color matrix 
+ containing the RGB value for every pixel. It is an example of 2D 
+ signal. </p>
+ <p> <br>
+ <img class="eq" src="../media/Tut_signali1_m_clip_image002_0000.jpg" alt="a" loading="lazy"><br>
+ figure 3: example of two-dimensional signal</p>
+ <p>In this tutorial we'll focus on 1D 
+ signals that depend on the independent variable - time. </p>
+ <p><strong><em>3. Periodic signals</em></strong></p>
+ <p>One signal is <strong><em><u>periodic</u> </em></strong>
+ if translation along the abscissa axis for <i>T</i>&nbsp;positions (CT) 
+ i.e. for <i>N</i> positions (DT)&nbsp;doesn't change the signal.</p>
+ <p> <img class="eq" src="../media/Tut_signali1_m_clip_image019.gif" alt="19" loading="lazy"> &#1080; <img class="eq" src="../media/Tut_signali1_m_clip_image021.gif" alt="21" loading="lazy"></p>
+ <p>The smallest value of <i>T</i> (or <i>N</i>) that 
+ satisfy the previous equation is called fundamental period. </p>
+ <p>
+ <img class="eq" src="../media/Tut_signali1_m_clip_image002_0001.jpg" alt="w" loading="lazy"><br>
+ figure 4: example of aperiodic and periodic signal</p>
+ <p><strong><em>4. </em></strong><strong><em>
+ Causal and anti-causal signals</em></strong></p>
+ <p><em>Causal signal </em>
+ <em>is a signal defined for </em> 
+ <img class="eq" src="../media/Tut_signali1_m_clip_image002_0000.gif" alt="12" loading="lazy"><em>(</em><img class="eq" src="../media/Tut_signali1_m_clip_image004_0000.gif" alt="12" loading="lazy"><em>) 
+ and is equal to zero for </em> 
+ <img class="eq" src="../media/Tut_signali1_m_clip_image006_0000.gif" alt="14" loading="lazy"><em>(</em><img class="eq" src="../media/Tut_signali1_m_clip_image008_0000.gif" alt="16" loading="lazy">)</p>
+ <p><em>Anti-causal signal</em> is a signal defined 
+ for 
+ <img class="eq" src="../media/Tut_signali1_m_clip_image006_0000.gif" alt="14" loading="lazy"><em>(</em><img class="eq" src="../media/Tut_signali1_m_clip_image008_0000.gif" alt="16" loading="lazy">) 
+ and is equal to zero for 
+ <img class="eq" src="../media/Tut_signali1_m_clip_image002_0000.gif" alt="12" loading="lazy"><em> 
+ (</em><img class="eq" src="../media/Tut_signali1_m_clip_image004_0000.gif" alt="12" loading="lazy"><em>)</em></p>
+ <p><em>Double-sided signal</em> is a signal that is 
+ sum of causal and anti-causal signal. </p>
+ <p>
+ <img class="eq" src="../media/Tut_signali1_m_clip_image002_0002.jpg" alt="t" loading="lazy"></p>
+ <p>figure 5: example of causal and 
+ anti-causal signal</p>
+ <p><strong><em>5. Even and odd signals</em></strong></p>
+ <p>A signal is even if&nbsp;<img class="eq" src="../media/Tut_signali1_m_clip_image002_0002.gif" alt="2" loading="lazy">(<img class="eq" src="../media/Tut_signali1_m_clip_image004_0002.gif" alt="4" loading="lazy">)&nbsp;holds.<br>
+ A signal is odd if 
+ <img class="eq" src="../media/Tut_signali1_m_clip_image006_0002.gif" alt="6" loading="lazy"> 
+ (<img class="eq" src="../media/Tut_signali1_m_clip_image008_0001.gif" alt="8" loading="lazy">) 
+ holds.</p>
+ <p>
+ <img class="eq" src="../media/Tut_signali1_m_clip_image002_0003.jpg" alt="e" loading="lazy"></p>
+ <p>figure 6: example of even and odd 
+ signal</p>
+ <p>Every signal that isn't even or odd can be 
+ represented as a sum of one even and one odd signal <br>
+ <img class="eq" src="../media/Tut_signali1_m_clip_image002_0003.gif" alt="q" loading="lazy">&nbsp; 
+ and&nbsp;&nbsp;<img class="eq" src="../media/Tut_signali1_m_clip_image004_0003.gif" alt="w" loading="lazy"></p>
+ <p>where&nbsp; 
+ <img class="eq" src="../media/Tut_signali1_m_clip_image006_0003.gif" alt="e" loading="lazy">&nbsp;is 
+ even&nbsp;and 
+ <img class="eq" src="../media/Tut_signali1_m_clip_image008_0002.gif" alt="r" loading="lazy"> 
+ is odd<br>
+ i.e.&nbsp;&nbsp;<img class="eq" src="../media/Tut_signali1_m_clip_image010_0000.gif" alt="t" loading="lazy"> 
+ is even and 
+ <img class="eq" src="../media/Tut_signali1_m_clip_image012.gif" alt="yu" loading="lazy"> 
+ is odd.</p>
+      </article>
+      <div class="pager"><span class="disabled">← Previous</span><a href="t_signali2.html">Next →</a></div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-cols">
+      <div><strong>DSP Online Course</strong><br>Blended learning system</div>
+      <div style="max-width:46ch">A TEMPUS project of the Faculty of Electrical Engineering and Information Technologies, Skopje, with the Faculty of Electrical Engineering and Computer Science, Maribor.</div>
+    </div>
+    <img src="../assets/img/tempus.gif" alt="TEMPUS">
+  </div>
+</footer>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>

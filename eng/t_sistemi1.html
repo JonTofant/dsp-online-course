@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Discrete Systems · DSP Online Course</title>
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav">
+    <a class="brand" href="index.html">
+      <span class="mark">∿</span>
+      <span class="brand-txt">DSP<small>Digital Signal Processing</small></span>
+    </a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span></button>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+<a href="tutorial.html" class="active">Tutorial</a>
+<a href="demo.html">Demos</a>
+<a href="exercises.html">Exercises</a>
+<a href="links.html">Links</a>
+<a href="contact.html">Contact</a>
+
+    </div>
+    <div class="nav-tools">
+      <div class="lang-switch"><a href="../eng/index.html" class="active" title="English">EN</a>
+<a href="../slo/index.html" title="Slovenščina">SL</a>
+<a href="../mac/index.html" title="Македонски">MK</a>
+</div>
+      <button class="icon-btn" data-theme-toggle aria-label="Toggle theme">🌙</button>
+    </div>
+  </nav>
+</header>
+
+<main class="container">
+  <div class="crumbs"><a href="index.html">Home</a><span>/</span><a href="tutorial.html">Tutorial</a><span>/</span>Discrete Systems</div>
+  <div class="tut-layout">
+    <aside class="tut-side"><h4>Chapters</h4><a href="t_signali1.html">Signals</a><a href="t_z1.html">Z-Transform</a><a href="t_sistemi1.html" class="active">Discrete Systems</a><a href="t_diskretizacija1.html">Sampling</a><a href="t_dft1.html">Discrete Fourier Transform</a><a href="t_digitalnifiltri1.html">Digital Filters</a></aside>
+    <div>
+      <div class="page-head">
+        <span class="eyebrow">Discrete Systems · 1/6</span>
+        <h1 class="page-title">Discrete Systems</h1>
+      </div>
+      <article class="tut-article">
+        <p><b>DISCRETE SYSTEMS: <strong>linear convolution</strong></b></p>
+<hr>
+<p><strong>Impulse response:</strong><strong> </strong>forced response when the input signal is unit sample <img class="eq" src="../media/Tut_sistemi1_e_clip_image002.gif" alt="1" loading="lazy">.</p>
+<p> <img class="eq" src="../media/Tut_sistemi1_m_image002_0000.gif" alt="sis_1_2" loading="lazy"> <img class="eq" src="../media/Tut_sistemi1_m_image003.gif" alt="sis_1-3" loading="lazy"> <img class="eq" src="../media/Tut_sistemi1_m_image006.gif" alt="sis_1_4" loading="lazy"> <br>
+ </p>
+<p><strong>Step response</strong>: forced response when the input signal is step function&nbsp; <img class="eq" src="../media/Tut_sistemi1_e_clip_image008.gif" alt="5" loading="lazy">.</p>
+<p> <img class="eq" src="../media/Tut_sistemi1_m_image008_0000.gif" alt="sis_1_6" loading="lazy"> <img class="eq" src="../media/Tut_sistemi1_m_image009.gif" alt="sis_1_7" loading="lazy">&nbsp;<img class="eq" src="../media/Tut_sistemi1_m_image012.gif" alt="sis_1_8" loading="lazy">&nbsp;</p>
+<ol>
+ <li>The Impulse response and the step response of a causal system are causal signals.</li>
+ <li>The relation impulse response-step response is the same as the relation unit sample-step function:</li>
+</ol>
+<p><img class="eq" src="../media/Tut_sistemi1_e_clip_image014.gif" alt="9" loading="lazy"> and <img class="eq" src="../media/Tut_sistemi1_e_clip_image016.gif" alt="10" loading="lazy"></p>
+
+<p><strong>Linear convolution</strong><strong>: </strong>the forced response <img class="eq" src="../media/Tut_sistemi1_e_clip_image018.gif" alt="11" loading="lazy">&nbsp;of a input signal (excitation) <img class="eq" src="../media/Tut_sistemi1_e_clip_image020.gif" alt="12" loading="lazy">&nbsp;is a linear convolution of the impulse response of the system and the input signal <img class="eq" src="../media/Tut_sistemi1_e_clip_image020_0000.gif" alt="13" loading="lazy">. </p>
+<p><img class="eq" src="../media/Tut_sistemi1_e_clip_image022.gif" alt="14" loading="lazy"></p>
+<p>The linear convolution is denoted as: <img class="eq" src="../media/Tut_sistemi1_e_clip_image024.gif" alt="15" loading="lazy">&nbsp;&nbsp;</p>
+      </article>
+      <div class="pager"><a href="t_z8.html">← Previous</a><a href="t_sistemi2.html">Next →</a></div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-cols">
+      <div><strong>DSP Online Course</strong><br>Blended learning system</div>
+      <div style="max-width:46ch">A TEMPUS project of the Faculty of Electrical Engineering and Information Technologies, Skopje, with the Faculty of Electrical Engineering and Computer Science, Maribor.</div>
+    </div>
+    <img src="../assets/img/tempus.gif" alt="TEMPUS">
+  </div>
+</footer>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>
